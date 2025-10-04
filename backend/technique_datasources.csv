@@ -1,0 +1,2117 @@
+external_id,name,datasource
+T1134,Access Token Manipulation,Process: OS API Execution
+T1134,Access Token Manipulation,Command: Command Execution
+T1134,Access Token Manipulation,User Account: User Account Metadata
+T1134,Access Token Manipulation,Process: Process Metadata
+T1134,Access Token Manipulation,Process: Process Creation
+T1134,Access Token Manipulation,Active Directory: Active Directory Object Modification
+T1087,Account Discovery,Process: Process Creation
+T1087,Account Discovery,Command: Command Execution
+T1087,Account Discovery,File: File Access
+T1098,Account Manipulation,Command: Command Execution
+T1098,Account Manipulation,Process: Process Creation
+T1098,Account Manipulation,Active Directory: Active Directory Object Modification
+T1098,Account Manipulation,File: File Modification
+T1098,Account Manipulation,Group: Group Modification
+T1098,Account Manipulation,User Account: User Account Modification
+T1010,Application Window Discovery,Process: Process Creation
+T1010,Application Window Discovery,Command: Command Execution
+T1010,Application Window Discovery,Process: OS API Execution
+T1123,Audio Capture,Process: OS API Execution
+T1123,Audio Capture,Command: Command Execution
+T1119,Automated Collection,User Account: User Account Authentication
+T1119,Automated Collection,Command: Command Execution
+T1119,Automated Collection,File: File Access
+T1119,Automated Collection,Script: Script Execution
+T1020,Automated Exfiltration,Command: Command Execution
+T1020,Automated Exfiltration,Network Traffic: Network Traffic Flow
+T1020,Automated Exfiltration,File: File Access
+T1020,Automated Exfiltration,Network Traffic: Network Connection Creation
+T1020,Automated Exfiltration,Network Traffic: Network Traffic Content
+T1020,Automated Exfiltration,Script: Script Execution
+T1176,Software Extensions,Process: Process Creation
+T1176,Software Extensions,Network Traffic: Network Traffic Flow
+T1176,Software Extensions,Command: Command Execution
+T1176,Software Extensions,File: File Creation
+T1176,Software Extensions,Network Traffic: Network Connection Creation
+T1176,Software Extensions,Windows Registry: Windows Registry Key Creation
+T1110,Brute Force,User Account: User Account Authentication
+T1110,Brute Force,Command: Command Execution
+T1110,Brute Force,Application Log: Application Log Content
+T1115,Clipboard Data,Process: OS API Execution
+T1115,Clipboard Data,Command: Command Execution
+T1059,Command and Scripting Interpreter,Script: Script Execution
+T1059,Command and Scripting Interpreter,Process: Process Creation
+T1059,Command and Scripting Interpreter,Process: Process Metadata
+T1059,Command and Scripting Interpreter,Module: Module Load
+T1059,Command and Scripting Interpreter,Command: Command Execution
+T1092,Communication Through Removable Media,Drive: Drive Creation
+T1092,Communication Through Removable Media,Drive: Drive Access
+T1090,Proxy,Network Traffic: Network Traffic Flow
+T1090,Proxy,Network Traffic: Network Traffic Content
+T1090,Proxy,Network Traffic: Network Connection Creation
+T1136,Create Account,Process: Process Creation
+T1136,Create Account,Command: Command Execution
+T1136,Create Account,User Account: User Account Creation
+T1003,OS Credential Dumping,Network Traffic: Network Traffic Content
+T1003,OS Credential Dumping,Process: Process Creation
+T1003,OS Credential Dumping,Network Traffic: Network Traffic Flow
+T1003,OS Credential Dumping,File: File Creation
+T1003,OS Credential Dumping,Windows Registry: Windows Registry Key Access
+T1003,OS Credential Dumping,Process: OS API Execution
+T1003,OS Credential Dumping,File: File Access
+T1003,OS Credential Dumping,Process: Process Access
+T1003,OS Credential Dumping,Command: Command Execution
+T1003,OS Credential Dumping,Active Directory: Active Directory Object Access
+T1132,Data Encoding,Network Traffic: Network Traffic Content
+T1001,Data Obfuscation,Network Traffic: Network Traffic Content
+T1074,Data Staged,File: File Access
+T1074,Data Staged,File: File Creation
+T1074,Data Staged,Windows Registry: Windows Registry Key Modification
+T1074,Data Staged,Command: Command Execution
+T1030,Data Transfer Size Limits,Network Traffic: Network Connection Creation
+T1030,Data Transfer Size Limits,Network Traffic: Network Traffic Flow
+T1005,Data from Local System,Process: OS API Execution
+T1005,Data from Local System,Script: Script Execution
+T1005,Data from Local System,Command: Command Execution
+T1005,Data from Local System,Process: Process Creation
+T1005,Data from Local System,File: File Access
+T1039,Data from Network Shared Drive,Network Share: Network Share Access
+T1039,Data from Network Shared Drive,Command: Command Execution
+T1039,Data from Network Shared Drive,Network Traffic: Network Connection Creation
+T1039,Data from Network Shared Drive,Network Traffic: Network Traffic Content
+T1039,Data from Network Shared Drive,Network Traffic: Network Traffic Flow
+T1039,Data from Network Shared Drive,File: File Access
+T1025,Data from Removable Media,Command: Command Execution
+T1025,Data from Removable Media,File: File Access
+T1140,Deobfuscate/Decode Files or Information,Process: Process Creation
+T1140,Deobfuscate/Decode Files or Information,Script: Script Execution
+T1140,Deobfuscate/Decode Files or Information,File: File Modification
+T1114,Email Collection,Logon Session: Logon Session Creation
+T1114,Email Collection,Application Log: Application Log Content
+T1114,Email Collection,Network Traffic: Network Connection Creation
+T1114,Email Collection,File: File Access
+T1114,Email Collection,Command: Command Execution
+T1106,Native API,Process: OS API Execution
+T1106,Native API,Module: Module Load
+T1129,Shared Modules,Process: OS API Execution
+T1129,Shared Modules,Module: Module Load
+T1048,Exfiltration Over Alternative Protocol,Cloud Storage: Cloud Storage Access
+T1048,Exfiltration Over Alternative Protocol,Network Traffic: Network Traffic Flow
+T1048,Exfiltration Over Alternative Protocol,Command: Command Execution
+T1048,Exfiltration Over Alternative Protocol,Network Traffic: Network Traffic Content
+T1048,Exfiltration Over Alternative Protocol,Application Log: Application Log Content
+T1048,Exfiltration Over Alternative Protocol,File: File Access
+T1048,Exfiltration Over Alternative Protocol,Network Traffic: Network Connection Creation
+T1041,Exfiltration Over C2 Channel,Command: Command Execution
+T1041,Exfiltration Over C2 Channel,File: File Access
+T1041,Exfiltration Over C2 Channel,Network Traffic: Network Connection Creation
+T1041,Exfiltration Over C2 Channel,Network Traffic: Network Traffic Content
+T1041,Exfiltration Over C2 Channel,Network Traffic: Network Traffic Flow
+T1011,Exfiltration Over Other Network Medium,Network Traffic: Network Traffic Flow
+T1011,Exfiltration Over Other Network Medium,Network Traffic: Network Connection Creation
+T1011,Exfiltration Over Other Network Medium,Network Traffic: Network Traffic Content
+T1011,Exfiltration Over Other Network Medium,File: File Access
+T1011,Exfiltration Over Other Network Medium,Command: Command Execution
+T1052,Exfiltration Over Physical Medium,File: File Access
+T1052,Exfiltration Over Physical Medium,Drive: Drive Creation
+T1052,Exfiltration Over Physical Medium,Process: Process Creation
+T1052,Exfiltration Over Physical Medium,Command: Command Execution
+T1068,Exploitation for Privilege Escalation,Driver: Driver Load
+T1068,Exploitation for Privilege Escalation,Process: Process Creation
+T1133,External Remote Services,Network Traffic: Network Connection Creation
+T1133,External Remote Services,Network Traffic: Network Traffic Flow
+T1133,External Remote Services,Logon Session: Logon Session Metadata
+T1133,External Remote Services,Application Log: Application Log Content
+T1133,External Remote Services,Network Traffic: Network Traffic Content
+T1008,Fallback Channels,Network Traffic: Network Traffic Flow
+T1008,Fallback Channels,Network Traffic: Network Connection Creation
+T1006,Direct Volume Access,File: File Creation
+T1006,Direct Volume Access,Drive: Drive Access
+T1006,Direct Volume Access,Command: Command Execution
+T1083,File and Directory Discovery,Command: Command Execution
+T1083,File and Directory Discovery,Process: Process Creation
+T1083,File and Directory Discovery,Process: OS API Execution
+T1187,Forced Authentication,File: File Access
+T1187,Forced Authentication,Network Traffic: Network Traffic Flow
+T1187,Forced Authentication,File: File Modification
+T1187,Forced Authentication,File: File Creation
+T1187,Forced Authentication,Network Traffic: Network Traffic Content
+T1070,Indicator Removal,Scheduled Job: Scheduled Job Modification
+T1070,Indicator Removal,File: File Modification
+T1070,Indicator Removal,Firewall: Firewall Rule Modification
+T1070,Indicator Removal,User Account: User Account Authentication
+T1070,Indicator Removal,File: File Metadata
+T1070,Indicator Removal,User Account: User Account Deletion
+T1070,Indicator Removal,Process: OS API Execution
+T1070,Indicator Removal,Application Log: Application Log Content
+T1070,Indicator Removal,Command: Command Execution
+T1070,Indicator Removal,File: File Deletion
+T1070,Indicator Removal,Process: Process Creation
+T1070,Indicator Removal,Windows Registry: Windows Registry Key Modification
+T1070,Indicator Removal,Network Traffic: Network Traffic Content
+T1070,Indicator Removal,Windows Registry: Windows Registry Key Deletion
+T1056,Input Capture,File: File Modification
+T1056,Input Capture,Process: Process Creation
+T1056,Input Capture,Module: Module Load
+T1056,Input Capture,File: File Creation
+T1056,Input Capture,Windows Registry: Windows Registry Key Modification
+T1056,Input Capture,Process: Process Metadata
+T1056,Input Capture,Command: Command Execution
+T1056,Input Capture,Process: OS API Execution
+T1056,Input Capture,Driver: Driver Load
+T1037,Boot or Logon Initialization Scripts,File: File Modification
+T1037,Boot or Logon Initialization Scripts,Windows Registry: Windows Registry Key Creation
+T1037,Boot or Logon Initialization Scripts,Command: Command Execution
+T1037,Boot or Logon Initialization Scripts,File: File Creation
+T1037,Boot or Logon Initialization Scripts,Process: Process Creation
+T1037,Boot or Logon Initialization Scripts,Active Directory: Active Directory Object Modification
+T1185,Browser Session Hijacking,Process: Process Modification
+T1185,Browser Session Hijacking,Process: Process Access
+T1185,Browser Session Hijacking,Logon Session: Logon Session Creation
+T1036,Masquerading,File: File Modification
+T1036,Masquerading,Process: Process Metadata
+T1036,Masquerading,Service: Service Creation
+T1036,Masquerading,Service: Service Metadata
+T1036,Masquerading,Process: Process Creation
+T1036,Masquerading,Image: Image Metadata
+T1036,Masquerading,Scheduled Job: Scheduled Job Metadata
+T1036,Masquerading,User Account: User Account Creation
+T1036,Masquerading,File: File Metadata
+T1036,Masquerading,Scheduled Job: Scheduled Job Modification
+T1036,Masquerading,Command: Command Execution
+T1036,Masquerading,Process: OS API Execution
+T1112,Modify Registry,Windows Registry: Windows Registry Key Modification
+T1112,Modify Registry,Process: OS API Execution
+T1112,Modify Registry,Network Traffic: Network Traffic Flow
+T1112,Modify Registry,Command: Command Execution
+T1112,Modify Registry,Windows Registry: Windows Registry Key Deletion
+T1112,Modify Registry,Windows Registry: Windows Registry Key Creation
+T1112,Modify Registry,Process: Process Creation
+T1104,Multi-Stage Channels,Network Traffic: Network Traffic Flow
+T1104,Multi-Stage Channels,Network Traffic: Network Connection Creation
+T1046,Network Service Discovery,Network Traffic: Network Traffic Flow
+T1046,Network Service Discovery,Command: Command Execution
+T1046,Network Service Discovery,Cloud Service: Cloud Service Enumeration
+T1135,Network Share Discovery,Process: OS API Execution
+T1135,Network Share Discovery,Command: Command Execution
+T1135,Network Share Discovery,Process: Process Creation
+T1040,Network Sniffing,Command: Command Execution
+T1040,Network Sniffing,Process: Process Creation
+T1027,Obfuscated Files or Information,WMI: WMI Creation
+T1027,Obfuscated Files or Information,Script: Script Execution
+T1027,Obfuscated Files or Information,File: File Creation
+T1027,Obfuscated Files or Information,Module: Module Load
+T1027,Obfuscated Files or Information,Application Log: Application Log Content
+T1027,Obfuscated Files or Information,Command: Command Execution
+T1027,Obfuscated Files or Information,File: File Metadata
+T1027,Obfuscated Files or Information,Process: OS API Execution
+T1027,Obfuscated Files or Information,Windows Registry: Windows Registry Key Creation
+T1027,Obfuscated Files or Information,Process: Process Creation
+T1137,Office Application Startup,File: File Creation
+T1137,Office Application Startup,Application Log: Application Log Content
+T1137,Office Application Startup,Windows Registry: Windows Registry Key Modification
+T1137,Office Application Startup,File: File Modification
+T1137,Office Application Startup,Module: Module Load
+T1137,Office Application Startup,Process: Process Creation
+T1137,Office Application Startup,Windows Registry: Windows Registry Key Creation
+T1137,Office Application Startup,Command: Command Execution
+T1120,Peripheral Device Discovery,Process: OS API Execution
+T1120,Peripheral Device Discovery,Process: Process Creation
+T1120,Peripheral Device Discovery,Command: Command Execution
+T1069,Permission Groups Discovery,Process: Process Creation
+T1069,Permission Groups Discovery,Group: Group Metadata
+T1069,Permission Groups Discovery,Command: Command Execution
+T1069,Permission Groups Discovery,Application Log: Application Log Content
+T1069,Permission Groups Discovery,Group: Group Enumeration
+T1057,Process Discovery,Process: Process Creation
+T1057,Process Discovery,Process: OS API Execution
+T1057,Process Discovery,Command: Command Execution
+T1055,Process Injection,Process: Process Access
+T1055,Process Injection,Process: Process Modification
+T1055,Process Injection,File: File Modification
+T1055,Process Injection,Process: Process Metadata
+T1055,Process Injection,File: File Metadata
+T1055,Process Injection,Process: OS API Execution
+T1055,Process Injection,Module: Module Load
+T1012,Query Registry,Process: OS API Execution
+T1012,Query Registry,Windows Registry: Windows Registry Key Access
+T1012,Query Registry,Command: Command Execution
+T1012,Query Registry,Process: Process Creation
+T1105,Ingress Tool Transfer,File: File Creation
+T1105,Ingress Tool Transfer,Network Traffic: Network Traffic Content
+T1105,Ingress Tool Transfer,Network Traffic: Network Traffic Flow
+T1105,Ingress Tool Transfer,Command: Command Execution
+T1105,Ingress Tool Transfer,Network Traffic: Network Connection Creation
+T1021,Remote Services,Module: Module Load
+T1021,Remote Services,Network Traffic: Network Connection Creation
+T1021,Remote Services,Command: Command Execution
+T1021,Remote Services,Network Share: Network Share Access
+T1021,Remote Services,WMI: WMI Creation
+T1021,Remote Services,Logon Session: Logon Session Creation
+T1021,Remote Services,Network Traffic: Network Traffic Flow
+T1021,Remote Services,Process: Process Creation
+T1018,Remote System Discovery,Command: Command Execution
+T1018,Remote System Discovery,File: File Access
+T1018,Remote System Discovery,Network Traffic: Network Connection Creation
+T1018,Remote System Discovery,Process: Process Creation
+T1091,Replication Through Removable Media,File: File Access
+T1091,Replication Through Removable Media,Process: Process Creation
+T1091,Replication Through Removable Media,Drive: Drive Creation
+T1091,Replication Through Removable Media,File: File Creation
+T1014,Rootkit,Drive: Drive Modification
+T1014,Rootkit,Firmware: Firmware Modification
+T1014,Rootkit,File: File Modification
+T1053,Scheduled Task/Job,Scheduled Job: Scheduled Job Creation
+T1053,Scheduled Task/Job,File: File Creation
+T1053,Scheduled Task/Job,Process: Process Creation
+T1053,Scheduled Task/Job,Container: Container Creation
+T1053,Scheduled Task/Job,Command: Command Execution
+T1053,Scheduled Task/Job,File: File Modification
+T1029,Scheduled Transfer,Network Traffic: Network Traffic Flow
+T1029,Scheduled Transfer,Network Traffic: Network Connection Creation
+T1113,Screen Capture,Command: Command Execution
+T1113,Screen Capture,Process: OS API Execution
+T1071,Application Layer Protocol,Network Traffic: Network Traffic Flow
+T1071,Application Layer Protocol,Network Traffic: Network Traffic Content
+T1095,Non-Application Layer Protocol,Network Traffic: Network Traffic Content
+T1095,Non-Application Layer Protocol,Network Traffic: Network Traffic Flow
+T1082,System Information Discovery,Process: OS API Execution
+T1082,System Information Discovery,Process: Process Creation
+T1082,System Information Discovery,Command: Command Execution
+T1016,System Network Configuration Discovery,Command: Command Execution
+T1016,System Network Configuration Discovery,Script: Script Execution
+T1016,System Network Configuration Discovery,Process: Process Creation
+T1016,System Network Configuration Discovery,Process: OS API Execution
+T1049,System Network Connections Discovery,Process: OS API Execution
+T1049,System Network Connections Discovery,Process: Process Creation
+T1049,System Network Connections Discovery,Command: Command Execution
+T1033,System Owner/User Discovery,Active Directory: Active Directory Object Access
+T1033,System Owner/User Discovery,Process: OS API Execution
+T1033,System Owner/User Discovery,Command: Command Execution
+T1033,System Owner/User Discovery,Network Traffic: Network Traffic Content
+T1033,System Owner/User Discovery,Process: Process Creation
+T1033,System Owner/User Discovery,Network Traffic: Network Traffic Flow
+T1033,System Owner/User Discovery,Windows Registry: Windows Registry Key Access
+T1033,System Owner/User Discovery,File: File Access
+T1033,System Owner/User Discovery,Process: Process Access
+T1007,System Service Discovery,Command: Command Execution
+T1007,System Service Discovery,Process: Process Creation
+T1007,System Service Discovery,Process: OS API Execution
+T1124,System Time Discovery,Process: OS API Execution
+T1124,System Time Discovery,Command: Command Execution
+T1124,System Time Discovery,Process: Process Creation
+T1080,Taint Shared Content,Network Share: Network Share Access
+T1080,Taint Shared Content,Process: Process Creation
+T1080,Taint Shared Content,File: File Modification
+T1080,Taint Shared Content,File: File Creation
+T1072,Software Deployment Tools,Process: Process Creation
+T1072,Software Deployment Tools,Application Log: Application Log Content
+T1127,Trusted Developer Utilities Proxy Execution,Command: Command Execution
+T1127,Trusted Developer Utilities Proxy Execution,Module: Module Load
+T1127,Trusted Developer Utilities Proxy Execution,Process: Process Metadata
+T1127,Trusted Developer Utilities Proxy Execution,Process: Process Creation
+T1111,Multi-Factor Authentication Interception,Driver: Driver Load
+T1111,Multi-Factor Authentication Interception,Process: OS API Execution
+T1111,Multi-Factor Authentication Interception,Windows Registry: Windows Registry Key Modification
+T1078,Valid Accounts,Logon Session: Logon Session Creation
+T1078,Valid Accounts,User Account: User Account Authentication
+T1078,Valid Accounts,Logon Session: Logon Session Metadata
+T1125,Video Capture,Process: OS API Execution
+T1125,Video Capture,Command: Command Execution
+T1102,Web Service,Network Traffic: Network Traffic Flow
+T1102,Web Service,Network Traffic: Network Traffic Content
+T1102,Web Service,Network Traffic: Network Connection Creation
+T1047,Windows Management Instrumentation,Network Traffic: Network Connection Creation
+T1047,Windows Management Instrumentation,Process: Process Creation
+T1047,Windows Management Instrumentation,WMI: WMI Creation
+T1047,Windows Management Instrumentation,Command: Command Execution
+T1003.008,/etc/passwd and /etc/shadow,File: File Access
+T1003.008,/etc/passwd and /etc/shadow,Command: Command Execution
+T1557.002,ARP Cache Poisoning,Network Traffic: Network Traffic Content
+T1557.002,ARP Cache Poisoning,Network Traffic: Network Traffic Flow
+T1558.004,AS-REP Roasting,Active Directory: Active Directory Credential Request
+T1548,Abuse Elevation Control Mechanism,Process: Process Creation
+T1548,Abuse Elevation Control Mechanism,User Account: User Account Modification
+T1548,Abuse Elevation Control Mechanism,Command: Command Execution
+T1548,Abuse Elevation Control Mechanism,Process: OS API Execution
+T1548,Abuse Elevation Control Mechanism,File: File Modification
+T1548,Abuse Elevation Control Mechanism,Process: Process Metadata
+T1548,Abuse Elevation Control Mechanism,File: File Metadata
+T1548,Abuse Elevation Control Mechanism,Windows Registry: Windows Registry Key Modification
+T1546.008,Accessibility Features,Process: Process Creation
+T1546.008,Accessibility Features,Command: Command Execution
+T1546.008,Accessibility Features,File: File Creation
+T1546.008,Accessibility Features,File: File Modification
+T1546.008,Accessibility Features,Windows Registry: Windows Registry Key Modification
+T1531,Account Access Removal,Active Directory: Active Directory Object Modification
+T1531,Account Access Removal,User Account: User Account Modification
+T1531,Account Access Removal,User Account: User Account Deletion
+T1583,Acquire Infrastructure,Internet Scan: Response Metadata
+T1583,Acquire Infrastructure,Internet Scan: Response Content
+T1583,Acquire Infrastructure,Domain Name: Active DNS
+T1583,Acquire Infrastructure,Domain Name: Passive DNS
+T1583,Acquire Infrastructure,Domain Name: Domain Registration
+T1595,Active Scanning,Network Traffic: Network Traffic Flow
+T1595,Active Scanning,Network Traffic: Network Traffic Content
+T1547.014,Active Setup,Command: Command Execution
+T1547.014,Active Setup,Windows Registry: Windows Registry Key Creation
+T1547.014,Active Setup,Process: Process Creation
+T1547.014,Active Setup,Windows Registry: Windows Registry Key Modification
+T1098.003,Additional Cloud Roles,User Account: User Account Modification
+T1137.006,Add-ins,Windows Registry: Windows Registry Key Modification
+T1137.006,Add-ins,File: File Modification
+T1137.006,Add-ins,Command: Command Execution
+T1137.006,Add-ins,Windows Registry: Windows Registry Key Creation
+T1137.006,Add-ins,Process: Process Creation
+T1137.006,Add-ins,File: File Creation
+T1098.001,Additional Cloud Credentials,User Account: User Account Modification
+T1098.001,Additional Cloud Credentials,Active Directory: Active Directory Object Creation
+T1098.001,Additional Cloud Credentials,Active Directory: Active Directory Object Modification
+T1557,Adversary-in-the-Middle,Application Log: Application Log Content
+T1557,Adversary-in-the-Middle,Network Traffic: Network Traffic Content
+T1557,Adversary-in-the-Middle,Windows Registry: Windows Registry Key Modification
+T1557,Adversary-in-the-Middle,Network Traffic: Network Traffic Flow
+T1557,Adversary-in-the-Middle,Service: Service Creation
+T1546.009,AppCert DLLs,Module: Module Load
+T1546.009,AppCert DLLs,Command: Command Execution
+T1546.009,AppCert DLLs,Process: OS API Execution
+T1546.009,AppCert DLLs,Windows Registry: Windows Registry Key Modification
+T1546.009,AppCert DLLs,Process: Process Creation
+T1546.010,AppInit DLLs,Process: Process Creation
+T1546.010,AppInit DLLs,Command: Command Execution
+T1546.010,AppInit DLLs,Module: Module Load
+T1546.010,AppInit DLLs,Windows Registry: Windows Registry Key Modification
+T1546.010,AppInit DLLs,Process: OS API Execution
+T1059.002,AppleScript,Command: Command Execution
+T1059.002,AppleScript,Process: Process Creation
+T1059.002,AppleScript,Process: OS API Execution
+T1550.001,Application Access Token,Web Credential: Web Credential Usage
+T1499.003,Application Exhaustion Flood,Network Traffic: Network Traffic Flow
+T1499.003,Application Exhaustion Flood,Network Traffic: Network Traffic Content
+T1499.003,Application Exhaustion Flood,Sensor Health: Host Status
+T1499.003,Application Exhaustion Flood,Application Log: Application Log Content
+T1546.011,Application Shimming,File: File Modification
+T1546.011,Application Shimming,Module: Module Load
+T1546.011,Application Shimming,Windows Registry: Windows Registry Key Modification
+T1546.011,Application Shimming,Command: Command Execution
+T1546.011,Application Shimming,Process: Process Creation
+T1499.004,Application or System Exploitation,Application Log: Application Log Content
+T1499.004,Application or System Exploitation,Sensor Health: Host Status
+T1499.004,Application or System Exploitation,Network Traffic: Network Traffic Content
+T1499.004,Application or System Exploitation,Network Traffic: Network Traffic Flow
+T1560,Archive Collected Data,Command: Command Execution
+T1560,Archive Collected Data,Script: Script Execution
+T1560,Archive Collected Data,Process: Process Creation
+T1560,Archive Collected Data,File: File Creation
+T1560.003,Archive via Custom Method,File: File Creation
+T1560.003,Archive via Custom Method,Script: Script Execution
+T1560.002,Archive via Library,Script: Script Execution
+T1560.002,Archive via Library,File: File Creation
+T1560.001,Archive via Utility,Process: Process Creation
+T1560.001,Archive via Utility,Command: Command Execution
+T1560.001,Archive via Utility,File: File Creation
+T1573.002,Asymmetric Cryptography,Network Traffic: Network Traffic Content
+T1055.004,Asynchronous Procedure Call,Process: OS API Execution
+T1055.004,Asynchronous Procedure Call,Process: Process Access
+T1055.004,Asynchronous Procedure Call,Process: Process Modification
+T1053.002,At,Command: Command Execution
+T1053.002,At,Scheduled Job: Scheduled Job Creation
+T1053.002,At,Network Traffic: Network Traffic Flow
+T1053.002,At,Process: Process Creation
+T1053.002,At,File: File Modification
+T1547.002,Authentication Package,Command: Command Execution
+T1547.002,Authentication Package,Windows Registry: Windows Registry Key Modification
+T1547.002,Authentication Package,Module: Module Load
+T1197,BITS Jobs,Command: Command Execution
+T1197,BITS Jobs,Network Traffic: Network Connection Creation
+T1197,BITS Jobs,Process: Process Creation
+T1197,BITS Jobs,Service: Service Metadata
+T1552.003,Bash History,File: File Access
+T1552.003,Bash History,Command: Command Execution
+T1102.002,Bidirectional Communication,Network Traffic: Network Traffic Content
+T1102.002,Bidirectional Communication,Network Traffic: Network Connection Creation
+T1102.002,Bidirectional Communication,Network Traffic: Network Traffic Flow
+T1027.001,Binary Padding,File: File Metadata
+T1547,Boot or Logon Autostart Execution,Process: OS API Execution
+T1547,Boot or Logon Autostart Execution,Module: Module Load
+T1547,Boot or Logon Autostart Execution,Command: Command Execution
+T1547,Boot or Logon Autostart Execution,File: File Creation
+T1547,Boot or Logon Autostart Execution,Windows Registry: Windows Registry Key Creation
+T1547,Boot or Logon Autostart Execution,Windows Registry: Windows Registry Key Modification
+T1547,Boot or Logon Autostart Execution,File: File Modification
+T1547,Boot or Logon Autostart Execution,Kernel: Kernel Module Load
+T1547,Boot or Logon Autostart Execution,Process: Process Creation
+T1547,Boot or Logon Autostart Execution,Driver: Driver Load
+T1542.003,Bootkit,File: File Creation
+T1542.003,Bootkit,Drive: Drive Modification
+T1542.003,Bootkit,File: File Modification
+T1217,Browser Information Discovery,Process: Process Creation
+T1217,Browser Information Discovery,Command: Command Execution
+T1217,Browser Information Discovery,File: File Access
+T1612,Build Image on Host,Image: Image Creation
+T1612,Build Image on Host,Network Traffic: Network Traffic Content
+T1612,Build Image on Host,Network Traffic: Network Connection Creation
+T1612,Build Image on Host,Network Traffic: Network Traffic Flow
+T1548.002,Bypass User Account Control,Windows Registry: Windows Registry Key Modification
+T1548.002,Bypass User Account Control,Command: Command Execution
+T1548.002,Bypass User Account Control,Process: Process Creation
+T1548.002,Bypass User Account Control,Process: Process Metadata
+T1218.003,CMSTP,Network Traffic: Network Connection Creation
+T1218.003,CMSTP,Command: Command Execution
+T1218.003,CMSTP,Process: Process Creation
+T1574.012,COR_PROFILER,Process: Process Creation
+T1574.012,COR_PROFILER,Windows Registry: Windows Registry Key Modification
+T1574.012,COR_PROFILER,Module: Module Load
+T1574.012,COR_PROFILER,Command: Command Execution
+T1003.005,Cached Domain Credentials,Command: Command Execution
+T1546.001,Change Default File Association,Process: Process Creation
+T1546.001,Change Default File Association,Command: Command Execution
+T1546.001,Change Default File Association,Windows Registry: Windows Registry Key Modification
+T1070.003,Clear Command History,Process: Process Creation
+T1070.003,Clear Command History,File: File Deletion
+T1070.003,Clear Command History,File: File Modification
+T1070.003,Clear Command History,Command: Command Execution
+T1070.003,Clear Command History,User Account: User Account Authentication
+T1070.002,Clear Linux or Mac System Logs,File: File Deletion
+T1070.002,Clear Linux or Mac System Logs,File: File Modification
+T1070.002,Clear Linux or Mac System Logs,Command: Command Execution
+T1070.001,Clear Windows Event Logs,Command: Command Execution
+T1070.001,Clear Windows Event Logs,File: File Deletion
+T1070.001,Clear Windows Event Logs,Process: OS API Execution
+T1070.001,Clear Windows Event Logs,Process: Process Creation
+T1592.004,Client Configurations,Internet Scan: Response Content
+T1136.003,Cloud Account,User Account: User Account Creation
+T1087.004,Cloud Account,Command: Command Execution
+T1078.004,Cloud Accounts,User Account: User Account Authentication
+T1078.004,Cloud Accounts,Logon Session: Logon Session Metadata
+T1078.004,Cloud Accounts,Logon Session: Logon Session Creation
+T1069.003,Cloud Groups,Command: Command Execution
+T1069.003,Cloud Groups,Application Log: Application Log Content
+T1069.003,Cloud Groups,Process: Process Creation
+T1069.003,Cloud Groups,Group: Group Metadata
+T1069.003,Cloud Groups,Group: Group Enumeration
+T1580,Cloud Infrastructure Discovery,Instance: Instance Enumeration
+T1580,Cloud Infrastructure Discovery,Cloud Storage: Cloud Storage Enumeration
+T1580,Cloud Infrastructure Discovery,Volume: Volume Enumeration
+T1580,Cloud Infrastructure Discovery,Snapshot: Snapshot Enumeration
+T1552.005,Cloud Instance Metadata API,User Account: User Account Authentication
+T1538,Cloud Service Dashboard,Logon Session: Logon Session Creation
+T1538,Cloud Service Dashboard,User Account: User Account Authentication
+T1526,Cloud Service Discovery,Cloud Service: Cloud Service Enumeration
+T1526,Cloud Service Discovery,Logon Session: Logon Session Creation
+T1619,Cloud Storage Object Discovery,Cloud Storage: Cloud Storage Access
+T1619,Cloud Storage Object Discovery,Cloud Storage: Cloud Storage Enumeration
+T1213.003,Code Repositories,Application Log: Application Log Content
+T1213.003,Code Repositories,Logon Session: Logon Session Creation
+T1553.002,Code Signing,File: File Metadata
+T1587.002,Code Signing Certificates,Malware Repository: Malware Metadata
+T1588.003,Code Signing Certificates,Malware Repository: Malware Metadata
+T1553.006,Code Signing Policy Modification,Command: Command Execution
+T1553.006,Code Signing Policy Modification,Windows Registry: Windows Registry Key Modification
+T1553.006,Code Signing Policy Modification,Process: Process Creation
+T1027.004,Compile After Delivery,Command: Command Execution
+T1027.004,Compile After Delivery,File: File Creation
+T1027.004,Compile After Delivery,Process: Process Creation
+T1027.004,Compile After Delivery,File: File Metadata
+T1218.001,Compiled HTML File,File: File Creation
+T1218.001,Compiled HTML File,Process: Process Creation
+T1218.001,Compiled HTML File,Command: Command Execution
+T1542.002,Component Firmware,Firmware: Firmware Modification
+T1542.002,Component Firmware,Process: OS API Execution
+T1542.002,Component Firmware,Driver: Driver Metadata
+T1559.001,Component Object Model,Module: Module Load
+T1559.001,Component Object Model,Script: Script Execution
+T1559.001,Component Object Model,Process: Process Creation
+T1546.015,Component Object Model Hijacking,Process: Process Creation
+T1546.015,Component Object Model Hijacking,Module: Module Load
+T1546.015,Component Object Model Hijacking,Windows Registry: Windows Registry Key Modification
+T1546.015,Component Object Model Hijacking,Command: Command Execution
+T1586,Compromise Accounts,Persona: Social Media
+T1586,Compromise Accounts,Network Traffic: Network Traffic Content
+T1554,Compromise Host Software Binary,File: File Deletion
+T1554,Compromise Host Software Binary,File: File Modification
+T1554,Compromise Host Software Binary,File: File Metadata
+T1554,Compromise Host Software Binary,File: File Creation
+T1195.003,Compromise Hardware Supply Chain,Sensor Health: Host Status
+T1584,Compromise Infrastructure,Internet Scan: Response Content
+T1584,Compromise Infrastructure,Domain Name: Domain Registration
+T1584,Compromise Infrastructure,Domain Name: Active DNS
+T1584,Compromise Infrastructure,Domain Name: Passive DNS
+T1584,Compromise Infrastructure,Internet Scan: Response Metadata
+T1195.001,Compromise Software Dependencies and Development Tools,File: File Metadata
+T1195.002,Compromise Software Supply Chain,File: File Metadata
+T1213.001,Confluence,Logon Session: Logon Session Creation
+T1213.001,Confluence,Application Log: Application Log Content
+T1552.007,Container API,User Account: User Account Authentication
+T1552.007,Container API,Command: Command Execution
+T1609,Container Administration Command,Command: Command Execution
+T1609,Container Administration Command,Process: Process Creation
+T1053.007,Container Orchestration Job,File: File Creation
+T1053.007,Container Orchestration Job,Container: Container Creation
+T1053.007,Container Orchestration Job,Scheduled Job: Scheduled Job Creation
+T1613,Container and Resource Discovery,Pod: Pod Enumeration
+T1613,Container and Resource Discovery,Container: Container Enumeration
+T1218.002,Control Panel,File: File Creation
+T1218.002,Control Panel,Module: Module Load
+T1218.002,Control Panel,Windows Registry: Windows Registry Key Modification
+T1218.002,Control Panel,Command: Command Execution
+T1218.002,Control Panel,Process: OS API Execution
+T1218.002,Control Panel,Process: Process Creation
+T1578.002,Create Cloud Instance,Instance: Instance Creation
+T1578.002,Create Cloud Instance,Instance: Instance Metadata
+T1134.002,Create Process with Token,Command: Command Execution
+T1134.002,Create Process with Token,Process: OS API Execution
+T1578.001,Create Snapshot,Snapshot: Snapshot Creation
+T1578.001,Create Snapshot,Snapshot: Snapshot Metadata
+T1543,Create or Modify System Process,Service: Service Creation
+T1543,Create or Modify System Process,Container: Container Creation
+T1543,Create or Modify System Process,Driver: Driver Load
+T1543,Create or Modify System Process,Service: Service Modification
+T1543,Create or Modify System Process,Process: Process Creation
+T1543,Create or Modify System Process,Windows Registry: Windows Registry Key Modification
+T1543,Create or Modify System Process,File: File Modification
+T1543,Create or Modify System Process,File: File Creation
+T1543,Create or Modify System Process,Windows Registry: Windows Registry Key Creation
+T1543,Create or Modify System Process,Process: OS API Execution
+T1543,Create or Modify System Process,Command: Command Execution
+T1056.004,Credential API Hooking,Process: Process Metadata
+T1056.004,Credential API Hooking,Module: Module Load
+T1056.004,Credential API Hooking,File: File Creation
+T1056.004,Credential API Hooking,File: File Modification
+T1056.004,Credential API Hooking,Command: Command Execution
+T1056.004,Credential API Hooking,Process: OS API Execution
+T1110.004,Credential Stuffing,Application Log: Application Log Content
+T1110.004,Credential Stuffing,User Account: User Account Authentication
+T1552.001,Credentials In Files,Command: Command Execution
+T1552.001,Credentials In Files,Process: Process Creation
+T1552.001,Credentials In Files,File: File Access
+T1555,Credentials from Password Stores,File: File Access
+T1555,Credentials from Password Stores,Command: Command Execution
+T1555,Credentials from Password Stores,Process: Process Access
+T1555,Credentials from Password Stores,Cloud Service: Cloud Service Enumeration
+T1555,Credentials from Password Stores,Process: Process Creation
+T1555,Credentials from Password Stores,Process: OS API Execution
+T1555.003,Credentials from Web Browsers,Command: Command Execution
+T1555.003,Credentials from Web Browsers,Process: Process Access
+T1555.003,Credentials from Web Browsers,File: File Access
+T1555.003,Credentials from Web Browsers,Process: OS API Execution
+T1552.002,Credentials in Registry,Process: Process Creation
+T1552.002,Credentials in Registry,Command: Command Execution
+T1552.002,Credentials in Registry,Windows Registry: Windows Registry Key Access
+T1053.003,Cron,File: File Modification
+T1053.003,Cron,Process: Process Creation
+T1053.003,Cron,Scheduled Job: Scheduled Job Creation
+T1053.003,Cron,Command: Command Execution
+T1003.006,DCSync,Active Directory: Active Directory Object Access
+T1003.006,DCSync,Network Traffic: Network Traffic Content
+T1003.006,DCSync,Network Traffic: Network Traffic Flow
+T1574.001,DLL,File: File Modification
+T1574.001,DLL,Process: Process Creation
+T1574.001,DLL,Module: Module Load
+T1574.001,DLL,File: File Creation
+T1071.004,DNS,Network Traffic: Network Traffic Content
+T1071.004,DNS,Network Traffic: Network Traffic Flow
+T1568.003,DNS Calculation,Network Traffic: Network Traffic Content
+T1584.002,DNS Server,Domain Name: Active DNS
+T1584.002,DNS Server,Domain Name: Passive DNS
+T1485,Data Destruction,Snapshot: Snapshot Deletion
+T1485,Data Destruction,Cloud Storage: Cloud Storage Modification
+T1485,Data Destruction,Process: Process Creation
+T1485,Data Destruction,File: File Deletion
+T1485,Data Destruction,Image: Image Deletion
+T1485,Data Destruction,Instance: Instance Deletion
+T1485,Data Destruction,File: File Modification
+T1485,Data Destruction,Volume: Volume Deletion
+T1485,Data Destruction,Cloud Storage: Cloud Storage Deletion
+T1485,Data Destruction,Command: Command Execution
+T1486,Data Encrypted for Impact,File: File Modification
+T1486,Data Encrypted for Impact,Cloud Storage: Cloud Storage Modification
+T1486,Data Encrypted for Impact,Network Share: Network Share Access
+T1486,Data Encrypted for Impact,File: File Creation
+T1486,Data Encrypted for Impact,Command: Command Execution
+T1486,Data Encrypted for Impact,Process: Process Creation
+T1565,Data Manipulation,Process: OS API Execution
+T1565,Data Manipulation,Network Traffic: Network Traffic Content
+T1565,Data Manipulation,File: File Creation
+T1565,Data Manipulation,Network Traffic: Network Traffic Flow
+T1565,Data Manipulation,File: File Deletion
+T1565,Data Manipulation,File: File Modification
+T1565,Data Manipulation,File: File Metadata
+T1530,Data from Cloud Storage,Cloud Service: Cloud Service Metadata
+T1530,Data from Cloud Storage,Cloud Storage: Cloud Storage Access
+T1602,Data from Configuration Repository,Network Traffic: Network Traffic Content
+T1602,Data from Configuration Repository,Network Traffic: Network Connection Creation
+T1213,Data from Information Repositories,Logon Session: Logon Session Creation
+T1213,Data from Information Repositories,Application Log: Application Log Content
+T1102.001,Dead Drop Resolver,Network Traffic: Network Traffic Content
+T1102.001,Dead Drop Resolver,Network Traffic: Network Traffic Flow
+T1491,Defacement,Network Traffic: Network Traffic Content
+T1491,Defacement,File: File Creation
+T1491,Defacement,Application Log: Application Log Content
+T1491,Defacement,File: File Modification
+T1078.001,Default Accounts,Logon Session: Logon Session Creation
+T1078.001,Default Accounts,User Account: User Account Authentication
+T1578.003,Delete Cloud Instance,Instance: Instance Metadata
+T1578.003,Delete Cloud Instance,Instance: Instance Deletion
+T1610,Deploy Container,Container: Container Start
+T1610,Deploy Container,Application Log: Application Log Content
+T1610,Deploy Container,Pod: Pod Creation
+T1610,Deploy Container,Container: Container Creation
+T1610,Deploy Container,Pod: Pod Modification
+T1587,Develop Capabilities,Malware Repository: Malware Content
+T1587,Develop Capabilities,Malware Repository: Malware Metadata
+T1587,Develop Capabilities,Internet Scan: Response Content
+T1587.003,Digital Certificates,Internet Scan: Response Content
+T1588.004,Digital Certificates,Certificate: Certificate Registration
+T1588.004,Digital Certificates,Internet Scan: Response Content
+T1498.001,Direct Network Flood,Network Traffic: Network Traffic Flow
+T1498.001,Direct Network Flood,Sensor Health: Host Status
+T1562.008,Disable or Modify Cloud Logs,Cloud Service: Cloud Service Modification
+T1562.008,Disable or Modify Cloud Logs,User Account: User Account Modification
+T1562.008,Disable or Modify Cloud Logs,Cloud Service: Cloud Service Disable
+T1600.002,Disable Crypto Hardware,File: File Modification
+T1562.002,Disable Windows Event Logging,Sensor Health: Host Status
+T1562.002,Disable Windows Event Logging,Command: Command Execution
+T1562.002,Disable Windows Event Logging,Windows Registry: Windows Registry Key Modification
+T1562.002,Disable Windows Event Logging,Script: Script Execution
+T1562.002,Disable Windows Event Logging,Process: Process Creation
+T1562.002,Disable Windows Event Logging,Windows Registry: Windows Registry Key Creation
+T1562.002,Disable Windows Event Logging,Application Log: Application Log Content
+T1562.007,Disable or Modify Cloud Firewall,Firewall: Firewall Disable
+T1562.007,Disable or Modify Cloud Firewall,Firewall: Firewall Rule Modification
+T1562.004,Disable or Modify System Firewall,Firewall: Firewall Rule Modification
+T1562.004,Disable or Modify System Firewall,Windows Registry: Windows Registry Key Modification
+T1562.004,Disable or Modify System Firewall,Command: Command Execution
+T1562.004,Disable or Modify System Firewall,Firewall: Firewall Disable
+T1562.001,Disable or Modify Tools,Sensor Health: Host Status
+T1562.001,Disable or Modify Tools,Process: Process Termination
+T1562.001,Disable or Modify Tools,Process: Process Creation
+T1562.001,Disable or Modify Tools,Service: Service Metadata
+T1562.001,Disable or Modify Tools,Windows Registry: Windows Registry Key Modification
+T1562.001,Disable or Modify Tools,Command: Command Execution
+T1562.001,Disable or Modify Tools,Windows Registry: Windows Registry Key Deletion
+T1562.001,Disable or Modify Tools,Driver: Driver Load
+T1561.001,Disk Content Wipe,Drive: Drive Modification
+T1561.001,Disk Content Wipe,Drive: Drive Access
+T1561.001,Disk Content Wipe,Driver: Driver Load
+T1561.001,Disk Content Wipe,Command: Command Execution
+T1561.001,Disk Content Wipe,Process: Process Creation
+T1561.002,Disk Structure Wipe,Driver: Driver Load
+T1561.002,Disk Structure Wipe,Drive: Drive Modification
+T1561.002,Disk Structure Wipe,Drive: Drive Access
+T1561.002,Disk Structure Wipe,Command: Command Execution
+T1561.002,Disk Structure Wipe,Process: Process Creation
+T1561,Disk Wipe,Driver: Driver Load
+T1561,Disk Wipe,Drive: Drive Access
+T1561,Disk Wipe,Command: Command Execution
+T1561,Disk Wipe,Drive: Drive Modification
+T1561,Disk Wipe,Process: Process Creation
+T1021.003,Distributed Component Object Model,Network Traffic: Network Connection Creation
+T1021.003,Distributed Component Object Model,Module: Module Load
+T1021.003,Distributed Component Object Model,Process: Process Creation
+T1136.002,Domain Account,Process: Process Creation
+T1136.002,Domain Account,Command: Command Execution
+T1136.002,Domain Account,User Account: User Account Creation
+T1087.002,Domain Account,Process: Process Creation
+T1087.002,Domain Account,Command: Command Execution
+T1087.002,Domain Account,Process: OS API Execution
+T1087.002,Domain Account,Network Traffic: Network Traffic Content
+T1087.002,Domain Account,Group: Group Enumeration
+T1078.002,Domain Accounts,User Account: User Account Authentication
+T1078.002,Domain Accounts,Logon Session: Logon Session Creation
+T1078.002,Domain Accounts,Logon Session: Logon Session Metadata
+T1556.001,Domain Controller Authentication,Logon Session: Logon Session Creation
+T1556.001,Domain Controller Authentication,Process: Process Access
+T1556.001,Domain Controller Authentication,File: File Modification
+T1556.001,Domain Controller Authentication,Process: OS API Execution
+T1090.004,Domain Fronting,Network Traffic: Network Traffic Content
+T1568.002,Domain Generation Algorithms,Network Traffic: Network Traffic Flow
+T1069.002,Domain Groups,Group: Group Enumeration
+T1069.002,Domain Groups,Command: Command Execution
+T1069.002,Domain Groups,Process: OS API Execution
+T1069.002,Domain Groups,Process: Process Creation
+T1484,Domain or Tenant Policy Modification,Active Directory: Active Directory Object Deletion
+T1484,Domain or Tenant Policy Modification,Active Directory: Active Directory Object Creation
+T1484,Domain or Tenant Policy Modification,Command: Command Execution
+T1484,Domain or Tenant Policy Modification,Active Directory: Active Directory Object Modification
+T1484,Domain or Tenant Policy Modification,Application Log: Application Log Content
+T1482,Domain Trust Discovery,Process: Process Creation
+T1482,Domain Trust Discovery,Command: Command Execution
+T1482,Domain Trust Discovery,Script: Script Execution
+T1482,Domain Trust Discovery,Network Traffic: Network Traffic Content
+T1482,Domain Trust Discovery,Process: OS API Execution
+T1484.002,Trust Modification,Command: Command Execution
+T1484.002,Trust Modification,Application Log: Application Log Content
+T1484.002,Trust Modification,Active Directory: Active Directory Object Modification
+T1484.002,Trust Modification,Active Directory: Active Directory Object Creation
+T1583.001,Domains,Domain Name: Passive DNS
+T1583.001,Domains,Domain Name: Domain Registration
+T1583.001,Domains,Domain Name: Active DNS
+T1584.001,Domains,Domain Name: Passive DNS
+T1584.001,Domains,Domain Name: Domain Registration
+T1584.001,Domains,Domain Name: Active DNS
+T1036.007,Double File Extension,File: File Creation
+T1036.007,Double File Extension,File: File Metadata
+T1562.010,Downgrade Attack,Command: Command Execution
+T1562.010,Downgrade Attack,Process: Process Creation
+T1562.010,Downgrade Attack,Process: Process Metadata
+T1601.002,Downgrade System Image,File: File Modification
+T1189,Drive-by Compromise,Application Log: Application Log Content
+T1189,Drive-by Compromise,Network Traffic: Network Traffic Content
+T1189,Drive-by Compromise,Process: Process Creation
+T1189,Drive-by Compromise,File: File Creation
+T1189,Drive-by Compromise,Network Traffic: Network Connection Creation
+T1608.004,Drive-by Target,Internet Scan: Response Content
+T1574.004,Dylib Hijacking,Module: Module Load
+T1574.004,Dylib Hijacking,File: File Creation
+T1574.004,Dylib Hijacking,File: File Modification
+T1559.002,Dynamic Data Exchange,Process: Process Creation
+T1559.002,Dynamic Data Exchange,Module: Module Load
+T1559.002,Dynamic Data Exchange,Script: Script Execution
+T1574.006,Dynamic Linker Hijacking,File: File Creation
+T1574.006,Dynamic Linker Hijacking,Command: Command Execution
+T1574.006,Dynamic Linker Hijacking,Module: Module Load
+T1574.006,Dynamic Linker Hijacking,Process: Process Creation
+T1574.006,Dynamic Linker Hijacking,File: File Modification
+T1568,Dynamic Resolution,Network Traffic: Network Connection Creation
+T1568,Dynamic Resolution,Network Traffic: Network Traffic Flow
+T1568,Dynamic Resolution,Network Traffic: Network Traffic Content
+T1055.001,Dynamic-link Library Injection,Process: Process Metadata
+T1055.001,Dynamic-link Library Injection,Process: Process Access
+T1055.001,Dynamic-link Library Injection,Process: Process Modification
+T1055.001,Dynamic-link Library Injection,Module: Module Load
+T1055.001,Dynamic-link Library Injection,Process: OS API Execution
+T1548.004,Elevated Execution with Prompt,Process: Process Creation
+T1548.004,Elevated Execution with Prompt,Process: OS API Execution
+T1087.003,Email Account,Process: Process Creation
+T1087.003,Email Account,Command: Command Execution
+T1589.002,Email Addresses,Network Traffic: Network Traffic Content
+T1114.003,Email Forwarding Rule,Command: Command Execution
+T1114.003,Email Forwarding Rule,Application Log: Application Log Content
+T1114.003,Email Forwarding Rule,Cloud Service: Cloud Service Metadata
+T1564.008,Email Hiding Rules,Command: Command Execution
+T1564.008,Email Hiding Rules,Application Log: Application Log Content
+T1564.008,Email Hiding Rules,File: File Modification
+T1546.014,Emond,File: File Creation
+T1546.014,Emond,Command: Command Execution
+T1546.014,Emond,Process: Process Creation
+T1546.014,Emond,File: File Modification
+T1573,Encrypted Channel,Network Traffic: Network Traffic Content
+T1499,Endpoint Denial of Service,Application Log: Application Log Content
+T1499,Endpoint Denial of Service,Network Traffic: Network Traffic Flow
+T1499,Endpoint Denial of Service,Network Traffic: Network Traffic Content
+T1499,Endpoint Denial of Service,Sensor Health: Host Status
+T1480.001,Environmental Keying,Process: Process Creation
+T1480.001,Environmental Keying,Command: Command Execution
+T1611,Escape to Host,Process: Process Creation
+T1611,Escape to Host,Kernel: Kernel Module Load
+T1611,Escape to Host,Container: Container Creation
+T1611,Escape to Host,Volume: Volume Modification
+T1611,Escape to Host,Process: OS API Execution
+T1585,Establish Accounts,Network Traffic: Network Traffic Content
+T1585,Establish Accounts,Persona: Social Media
+T1546,Event Triggered Execution,Module: Module Load
+T1546,Event Triggered Execution,WMI: WMI Creation
+T1546,Event Triggered Execution,File: File Metadata
+T1546,Event Triggered Execution,File: File Creation
+T1546,Event Triggered Execution,File: File Modification
+T1546,Event Triggered Execution,Windows Registry: Windows Registry Key Modification
+T1546,Event Triggered Execution,Command: Command Execution
+T1546,Event Triggered Execution,Cloud Service: Cloud Service Modification
+T1546,Event Triggered Execution,Process: Process Creation
+T1098.002,Additional Email Delegate Permissions,Group: Group Modification
+T1098.002,Additional Email Delegate Permissions,Application Log: Application Log Content
+T1098.002,Additional Email Delegate Permissions,User Account: User Account Modification
+T1574.005,Executable Installer File Permissions Weakness,Service: Service Metadata
+T1574.005,Executable Installer File Permissions Weakness,File: File Modification
+T1574.005,Executable Installer File Permissions Weakness,File: File Creation
+T1574.005,Executable Installer File Permissions Weakness,Process: Process Creation
+T1574.005,Executable Installer File Permissions Weakness,Module: Module Load
+T1480,Execution Guardrails,Process: Process Creation
+T1480,Execution Guardrails,Command: Command Execution
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Network Traffic: Network Traffic Flow
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Command: Command Execution
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,File: File Access
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Network Traffic: Network Connection Creation
+T1048.002,Exfiltration Over Asymmetric Encrypted Non-C2 Protocol,Network Traffic: Network Traffic Content
+T1011.001,Exfiltration Over Bluetooth,Network Traffic: Network Traffic Flow
+T1011.001,Exfiltration Over Bluetooth,Command: Command Execution
+T1011.001,Exfiltration Over Bluetooth,File: File Access
+T1011.001,Exfiltration Over Bluetooth,Network Traffic: Network Traffic Content
+T1011.001,Exfiltration Over Bluetooth,Network Traffic: Network Connection Creation
+T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,Network Traffic: Network Traffic Flow
+T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,Network Traffic: Network Traffic Content
+T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,Command: Command Execution
+T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,File: File Access
+T1048.001,Exfiltration Over Symmetric Encrypted Non-C2 Protocol,Network Traffic: Network Connection Creation
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,Network Traffic: Network Traffic Flow
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,File: File Access
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,Network Traffic: Network Traffic Content
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,Command: Command Execution
+T1048.003,Exfiltration Over Unencrypted Non-C2 Protocol,Network Traffic: Network Connection Creation
+T1567,Exfiltration Over Web Service,Network Traffic: Network Traffic Content
+T1567,Exfiltration Over Web Service,Network Traffic: Network Connection Creation
+T1567,Exfiltration Over Web Service,Command: Command Execution
+T1567,Exfiltration Over Web Service,Network Traffic: Network Traffic Flow
+T1567,Exfiltration Over Web Service,File: File Access
+T1567,Exfiltration Over Web Service,Application Log: Application Log Content
+T1052.001,Exfiltration over USB,Process: Process Creation
+T1052.001,Exfiltration over USB,Drive: Drive Creation
+T1052.001,Exfiltration over USB,File: File Access
+T1052.001,Exfiltration over USB,Command: Command Execution
+T1567.002,Exfiltration to Cloud Storage,Network Traffic: Network Traffic Content
+T1567.002,Exfiltration to Cloud Storage,Network Traffic: Network Connection Creation
+T1567.002,Exfiltration to Cloud Storage,Network Traffic: Network Traffic Flow
+T1567.002,Exfiltration to Cloud Storage,File: File Access
+T1567.002,Exfiltration to Cloud Storage,Command: Command Execution
+T1567.001,Exfiltration to Code Repository,Command: Command Execution
+T1567.001,Exfiltration to Code Repository,Network Traffic: Network Traffic Content
+T1567.001,Exfiltration to Code Repository,Network Traffic: Network Traffic Flow
+T1567.001,Exfiltration to Code Repository,File: File Access
+T1190,Exploit Public-Facing Application,Network Traffic: Network Traffic Content
+T1190,Exploit Public-Facing Application,Application Log: Application Log Content
+T1203,Exploitation for Client Execution,Process: Process Creation
+T1203,Exploitation for Client Execution,File: File Modification
+T1203,Exploitation for Client Execution,Application Log: Application Log Content
+T1203,Exploitation for Client Execution,Network Traffic: Network Traffic Flow
+T1212,Exploitation for Credential Access,User Account: User Account Authentication
+T1212,Exploitation for Credential Access,Process: Process Creation
+T1212,Exploitation for Credential Access,Application Log: Application Log Content
+T1211,Exploitation for Defense Evasion,Application Log: Application Log Content
+T1211,Exploitation for Defense Evasion,Process: Process Creation
+T1210,Exploitation of Remote Services,Network Traffic: Network Traffic Content
+T1210,Exploitation of Remote Services,Application Log: Application Log Content
+T1491.002,External Defacement,Application Log: Application Log Content
+T1491.002,External Defacement,File: File Modification
+T1491.002,External Defacement,File: File Creation
+T1491.002,External Defacement,Network Traffic: Network Traffic Content
+T1090.002,External Proxy,Network Traffic: Network Connection Creation
+T1090.002,External Proxy,Network Traffic: Network Traffic Content
+T1090.002,External Proxy,Network Traffic: Network Traffic Flow
+T1055.011,Extra Window Memory Injection,Process: OS API Execution
+T1568.001,Fast Flux DNS,Network Traffic: Network Traffic Flow
+T1568.001,Fast Flux DNS,Network Traffic: Network Connection Creation
+T1070.004,File Deletion,Command: Command Execution
+T1070.004,File Deletion,File: File Deletion
+T1071.002,File Transfer Protocols,Network Traffic: Network Traffic Content
+T1071.002,File Transfer Protocols,Network Traffic: Network Traffic Flow
+T1222,File and Directory Permissions Modification,Process: Process Creation
+T1222,File and Directory Permissions Modification,Active Directory: Active Directory Object Modification
+T1222,File and Directory Permissions Modification,Command: Command Execution
+T1222,File and Directory Permissions Modification,File: File Metadata
+T1495,Firmware Corruption,Firmware: Firmware Modification
+T1606,Forge Web Credentials,Web Credential: Web Credential Usage
+T1606,Forge Web Credentials,Web Credential: Web Credential Creation
+T1606,Forge Web Credentials,Logon Session: Logon Session Creation
+T1056.002,GUI Input Capture,Script: Script Execution
+T1056.002,GUI Input Capture,Command: Command Execution
+T1056.002,GUI Input Capture,Process: Process Creation
+T1553.001,Gatekeeper Bypass,Process: Process Creation
+T1553.001,Gatekeeper Bypass,Command: Command Execution
+T1553.001,Gatekeeper Bypass,File: File Metadata
+T1553.001,Gatekeeper Bypass,File: File Modification
+T1592,Gather Victim Host Information,Internet Scan: Response Content
+T1589,Gather Victim Identity Information,Network Traffic: Network Traffic Content
+T1558.001,Golden Ticket,Active Directory: Active Directory Credential Request
+T1558.001,Golden Ticket,Logon Session: Logon Session Metadata
+T1615,Group Policy Discovery,Script: Script Execution
+T1615,Group Policy Discovery,Active Directory: Active Directory Object Access
+T1615,Group Policy Discovery,Process: Process Creation
+T1615,Group Policy Discovery,Command: Command Execution
+T1615,Group Policy Discovery,Network Traffic: Network Traffic Content
+T1484.001,Group Policy Modification,Command: Command Execution
+T1484.001,Group Policy Modification,Active Directory: Active Directory Object Creation
+T1484.001,Group Policy Modification,Active Directory: Active Directory Object Modification
+T1484.001,Group Policy Modification,Active Directory: Active Directory Object Deletion
+T1552.006,Group Policy Preferences,File: File Access
+T1552.006,Group Policy Preferences,Command: Command Execution
+T1027.006,HTML Smuggling,File: File Creation
+T1592.001,Hardware,Internet Scan: Response Content
+T1200,Hardware Additions,Network Traffic: Network Traffic Flow
+T1200,Hardware Additions,Drive: Drive Creation
+T1200,Hardware Additions,Application Log: Application Log Content
+T1564.005,Hidden File System,Firmware: Firmware Modification
+T1564.005,Hidden File System,File: File Modification
+T1564.005,Hidden File System,Windows Registry: Windows Registry Key Modification
+T1564.001,Hidden Files and Directories,Process: Process Creation
+T1564.001,Hidden Files and Directories,File: File Creation
+T1564.001,Hidden Files and Directories,File: File Metadata
+T1564.001,Hidden Files and Directories,Command: Command Execution
+T1564.002,Hidden Users,File: File Modification
+T1564.002,Hidden Users,User Account: User Account Creation
+T1564.002,Hidden Users,Windows Registry: Windows Registry Key Modification
+T1564.002,Hidden Users,Process: Process Creation
+T1564.002,Hidden Users,Command: Command Execution
+T1564.002,Hidden Users,User Account: User Account Metadata
+T1564.003,Hidden Window,File: File Modification
+T1564.003,Hidden Window,Command: Command Execution
+T1564.003,Hidden Window,Process: Process Creation
+T1564.003,Hidden Window,Windows Registry: Windows Registry Key Modification
+T1564.003,Hidden Window,Script: Script Execution
+T1564,Hide Artifacts,File: File Metadata
+T1564,Hide Artifacts,Application Log: Application Log Content
+T1564,Hide Artifacts,Process: Process Creation
+T1564,Hide Artifacts,Command: Command Execution
+T1564,Hide Artifacts,File: File Modification
+T1564,Hide Artifacts,Firmware: Firmware Modification
+T1564,Hide Artifacts,Service: Service Creation
+T1564,Hide Artifacts,Windows Registry: Windows Registry Key Modification
+T1564,Hide Artifacts,Script: Script Execution
+T1564,Hide Artifacts,User Account: User Account Creation
+T1564,Hide Artifacts,Process: OS API Execution
+T1564,Hide Artifacts,User Account: User Account Metadata
+T1564,Hide Artifacts,File: File Creation
+T1574,Hijack Execution Flow,Windows Registry: Windows Registry Key Modification
+T1574,Hijack Execution Flow,File: File Creation
+T1574,Hijack Execution Flow,Module: Module Load
+T1574,Hijack Execution Flow,Process: Process Creation
+T1574,Hijack Execution Flow,Service: Service Metadata
+T1574,Hijack Execution Flow,File: File Modification
+T1574,Hijack Execution Flow,Command: Command Execution
+T1505.004,IIS Components,File: File Creation
+T1505.004,IIS Components,Command: Command Execution
+T1505.004,IIS Components,File: File Modification
+T1546.012,Image File Execution Options Injection,Command: Command Execution
+T1546.012,Image File Execution Options Injection,Windows Registry: Windows Registry Key Modification
+T1546.012,Image File Execution Options Injection,Process: Process Creation
+T1562.003,Impair Command History Logging,Sensor Health: Host Status
+T1562.003,Impair Command History Logging,Command: Command Execution
+T1562,Impair Defenses,File: File Modification
+T1562,Impair Defenses,Cloud Service: Cloud Service Disable
+T1562,Impair Defenses,Firewall: Firewall Rule Modification
+T1562,Impair Defenses,Command: Command Execution
+T1562,Impair Defenses,Script: Script Execution
+T1562,Impair Defenses,Process: Process Modification
+T1562,Impair Defenses,Windows Registry: Windows Registry Key Deletion
+T1562,Impair Defenses,Process: Process Termination
+T1562,Impair Defenses,Service: Service Metadata
+T1562,Impair Defenses,Process: Process Metadata
+T1562,Impair Defenses,Cloud Service: Cloud Service Modification
+T1562,Impair Defenses,User Account: User Account Modification
+T1562,Impair Defenses,File: File Deletion
+T1562,Impair Defenses,Sensor Health: Host Status
+T1562,Impair Defenses,Process: OS API Execution
+T1562,Impair Defenses,Process: Process Creation
+T1562,Impair Defenses,Windows Registry: Windows Registry Key Modification
+T1562,Impair Defenses,Driver: Driver Load
+T1562,Impair Defenses,Firewall: Firewall Disable
+T1525,Implant Internal Image,Image: Image Metadata
+T1525,Implant Internal Image,Image: Image Creation
+T1525,Implant Internal Image,Image: Image Modification
+T1562.006,Indicator Blocking,Command: Command Execution
+T1562.006,Indicator Blocking,Sensor Health: Host Status
+T1562.006,Indicator Blocking,Windows Registry: Windows Registry Key Modification
+T1562.006,Indicator Blocking,Process: Process Creation
+T1027.005,Indicator Removal from Tools,Application Log: Application Log Content
+T1202,Indirect Command Execution,Command: Command Execution
+T1202,Indirect Command Execution,Process: Process Creation
+T1490,Inhibit System Recovery,Process: Process Creation
+T1490,Inhibit System Recovery,Windows Registry: Windows Registry Key Modification
+T1490,Inhibit System Recovery,Cloud Storage: Cloud Storage Deletion
+T1490,Inhibit System Recovery,Command: Command Execution
+T1490,Inhibit System Recovery,Service: Service Metadata
+T1490,Inhibit System Recovery,Snapshot: Snapshot Deletion
+T1490,Inhibit System Recovery,File: File Deletion
+T1608.003,Install Digital Certificate,Internet Scan: Response Content
+T1553.004,Install Root Certificate,Command: Command Execution
+T1553.004,Install Root Certificate,Process: Process Creation
+T1553.004,Install Root Certificate,Windows Registry: Windows Registry Key Modification
+T1553.004,Install Root Certificate,Windows Registry: Windows Registry Key Creation
+T1218.004,InstallUtil,Process: Process Creation
+T1218.004,InstallUtil,Command: Command Execution
+T1559,Inter-Process Communication,Module: Module Load
+T1559,Inter-Process Communication,Process: Process Creation
+T1559,Inter-Process Communication,Script: Script Execution
+T1559,Inter-Process Communication,Process: Process Access
+T1491.001,Internal Defacement,File: File Creation
+T1491.001,Internal Defacement,Network Traffic: Network Traffic Content
+T1491.001,Internal Defacement,Application Log: Application Log Content
+T1491.001,Internal Defacement,File: File Modification
+T1090.001,Internal Proxy,Network Traffic: Network Traffic Flow
+T1090.001,Internal Proxy,Network Traffic: Network Traffic Content
+T1090.001,Internal Proxy,Network Traffic: Network Connection Creation
+T1534,Internal Spearphishing,Network Traffic: Network Traffic Content
+T1534,Internal Spearphishing,Network Traffic: Network Traffic Flow
+T1534,Internal Spearphishing,Application Log: Application Log Content
+T1016.001,Internet Connection Discovery,Process: Process Creation
+T1016.001,Internet Connection Discovery,Command: Command Execution
+T1036.001,Invalid Code Signature,File: File Metadata
+T1059.007,JavaScript,Module: Module Load
+T1059.007,JavaScript,Process: Process Creation
+T1059.007,JavaScript,Script: Script Execution
+T1059.007,JavaScript,Command: Command Execution
+T1001.001,Junk Data,Network Traffic: Network Traffic Content
+T1558.003,Kerberoasting,Active Directory: Active Directory Credential Request
+T1547.006,Kernel Modules and Extensions,Command: Command Execution
+T1547.006,Kernel Modules and Extensions,File: File Creation
+T1547.006,Kernel Modules and Extensions,File: File Modification
+T1547.006,Kernel Modules and Extensions,Kernel: Kernel Module Load
+T1547.006,Kernel Modules and Extensions,Process: Process Creation
+T1555.001,Keychain,Command: Command Execution
+T1555.001,Keychain,Process: Process Creation
+T1555.001,Keychain,Process: OS API Execution
+T1555.001,Keychain,File: File Access
+T1056.001,Keylogging,Driver: Driver Load
+T1056.001,Keylogging,Process: OS API Execution
+T1056.001,Keylogging,Windows Registry: Windows Registry Key Modification
+T1546.006,LC_LOAD_DYLIB Addition,Command: Command Execution
+T1546.006,LC_LOAD_DYLIB Addition,File: File Metadata
+T1546.006,LC_LOAD_DYLIB Addition,Process: Process Creation
+T1546.006,LC_LOAD_DYLIB Addition,File: File Modification
+T1546.006,LC_LOAD_DYLIB Addition,Module: Module Load
+T1557.001,LLMNR/NBT-NS Poisoning and SMB Relay,Service: Service Creation
+T1557.001,LLMNR/NBT-NS Poisoning and SMB Relay,Network Traffic: Network Traffic Flow
+T1557.001,LLMNR/NBT-NS Poisoning and SMB Relay,Network Traffic: Network Traffic Content
+T1557.001,LLMNR/NBT-NS Poisoning and SMB Relay,Windows Registry: Windows Registry Key Modification
+T1003.004,LSA Secrets,Windows Registry: Windows Registry Key Access
+T1003.004,LSA Secrets,Command: Command Execution
+T1547.008,LSASS Driver,Module: Module Load
+T1547.008,LSASS Driver,File: File Creation
+T1547.008,LSASS Driver,Driver: Driver Load
+T1547.008,LSASS Driver,File: File Modification
+T1003.001,LSASS Memory,Process: Process Access
+T1003.001,LSASS Memory,Windows Registry: Windows Registry Key Modification
+T1003.001,LSASS Memory,Process: Process Creation
+T1003.001,LSASS Memory,Process: OS API Execution
+T1003.001,LSASS Memory,Logon Session: Logon Session Creation
+T1003.001,LSASS Memory,Command: Command Execution
+T1003.001,LSASS Memory,File: File Creation
+T1570,Lateral Tool Transfer,Named Pipe: Named Pipe Metadata
+T1570,Lateral Tool Transfer,Network Share: Network Share Access
+T1570,Lateral Tool Transfer,Network Traffic: Network Traffic Flow
+T1570,Lateral Tool Transfer,Command: Command Execution
+T1570,Lateral Tool Transfer,Process: Process Creation
+T1570,Lateral Tool Transfer,File: File Creation
+T1570,Lateral Tool Transfer,Network Traffic: Network Traffic Content
+T1570,Lateral Tool Transfer,File: File Metadata
+T1543.001,Launch Agent,File: File Modification
+T1543.001,Launch Agent,Service: Service Modification
+T1543.001,Launch Agent,File: File Creation
+T1543.001,Launch Agent,Service: Service Creation
+T1543.001,Launch Agent,Command: Command Execution
+T1543.004,Launch Daemon,Process: Process Creation
+T1543.004,Launch Daemon,File: File Creation
+T1543.004,Launch Daemon,File: File Modification
+T1543.004,Launch Daemon,Service: Service Modification
+T1543.004,Launch Daemon,Command: Command Execution
+T1543.004,Launch Daemon,Service: Service Creation
+T1569.001,Launchctl,Process: Process Creation
+T1569.001,Launchctl,Command: Command Execution
+T1569.001,Launchctl,Service: Service Creation
+T1569.001,Launchctl,File: File Modification
+T1608.005,Link Target,Internet Scan: Response Content
+T1222.002,Linux and Mac File and Directory Permissions Modification,Process: Process Creation
+T1222.002,Linux and Mac File and Directory Permissions Modification,File: File Metadata
+T1222.002,Linux and Mac File and Directory Permissions Modification,Command: Command Execution
+T1136.001,Local Account,User Account: User Account Creation
+T1136.001,Local Account,Process: Process Creation
+T1136.001,Local Account,Command: Command Execution
+T1087.001,Local Account,Process: OS API Execution
+T1087.001,Local Account,Group: Group Enumeration
+T1087.001,Local Account,Process: Process Creation
+T1087.001,Local Account,Command: Command Execution
+T1087.001,Local Account,File: File Access
+T1078.003,Local Accounts,Logon Session: Logon Session Creation
+T1078.003,Local Accounts,Logon Session: Logon Session Metadata
+T1078.003,Local Accounts,User Account: User Account Authentication
+T1074.001,Local Data Staging,File: File Creation
+T1074.001,Local Data Staging,Windows Registry: Windows Registry Key Modification
+T1074.001,Local Data Staging,File: File Access
+T1074.001,Local Data Staging,Command: Command Execution
+T1114.001,Local Email Collection,File: File Access
+T1114.001,Local Email Collection,Command: Command Execution
+T1069.001,Local Groups,Process: OS API Execution
+T1069.001,Local Groups,Process: Process Creation
+T1069.001,Local Groups,Group: Group Enumeration
+T1069.001,Local Groups,Command: Command Execution
+T1547.015,Login Items,Process: Process Creation
+T1547.015,Login Items,File: File Creation
+T1547.015,Login Items,File: File Modification
+T1037.002,Login Hook,File: File Creation
+T1037.002,Login Hook,File: File Modification
+T1037.002,Login Hook,Process: Process Creation
+T1037.002,Login Hook,Command: Command Execution
+T1037.001,Logon Script (Windows),Command: Command Execution
+T1037.001,Logon Script (Windows),Process: Process Creation
+T1037.001,Logon Script (Windows),Windows Registry: Windows Registry Key Creation
+T1218.014,MMC,Command: Command Execution
+T1218.014,MMC,File: File Creation
+T1218.014,MMC,Process: Process Creation
+T1127.001,MSBuild,Command: Command Execution
+T1127.001,MSBuild,Process: Process Creation
+T1071.003,Mail Protocols,Network Traffic: Network Traffic Content
+T1071.003,Mail Protocols,Network Traffic: Network Traffic Flow
+T1134.003,Make and Impersonate Token,Process: OS API Execution
+T1134.003,Make and Impersonate Token,Command: Command Execution
+T1204.002,Malicious File,Process: Process Creation
+T1204.002,Malicious File,File: File Creation
+T1204.003,Malicious Image,Application Log: Application Log Content
+T1204.003,Malicious Image,Command: Command Execution
+T1204.003,Malicious Image,Image: Image Creation
+T1204.003,Malicious Image,Container: Container Start
+T1204.003,Malicious Image,Container: Container Creation
+T1204.003,Malicious Image,Instance: Instance Start
+T1204.003,Malicious Image,Instance: Instance Creation
+T1204.001,Malicious Link,File: File Creation
+T1204.001,Malicious Link,Network Traffic: Network Traffic Content
+T1204.001,Malicious Link,Network Traffic: Network Connection Creation
+T1587.001,Malware,Malware Repository: Malware Content
+T1587.001,Malware,Malware Repository: Malware Metadata
+T1588.001,Malware,Malware Repository: Malware Metadata
+T1588.001,Malware,Malware Repository: Malware Content
+T1553.005,Mark-of-the-Web Bypass,File: File Metadata
+T1553.005,Mark-of-the-Web Bypass,File: File Creation
+T1036.004,Masquerade Task or Service,Scheduled Job: Scheduled Job Modification
+T1036.004,Masquerade Task or Service,Service: Service Creation
+T1036.004,Masquerade Task or Service,Command: Command Execution
+T1036.004,Masquerade Task or Service,Service: Service Metadata
+T1036.004,Masquerade Task or Service,Scheduled Job: Scheduled Job Metadata
+T1036.005,Match Legitimate Resource Name or Location,File: File Metadata
+T1036.005,Match Legitimate Resource Name or Location,Image: Image Metadata
+T1036.005,Match Legitimate Resource Name or Location,Process: Process Metadata
+T1036.005,Match Legitimate Resource Name or Location,Process: Process Creation
+T1218.013,Mavinject,Command: Command Execution
+T1218.013,Mavinject,Process: Process Creation
+T1556,Modify Authentication Process,Application Log: Application Log Content
+T1556,Modify Authentication Process,Process: Process Access
+T1556,Modify Authentication Process,Logon Session: Logon Session Creation
+T1556,Modify Authentication Process,Active Directory: Active Directory Object Modification
+T1556,Modify Authentication Process,User Account: User Account Authentication
+T1556,Modify Authentication Process,Process: OS API Execution
+T1556,Modify Authentication Process,Windows Registry: Windows Registry Key Creation
+T1556,Modify Authentication Process,File: File Creation
+T1556,Modify Authentication Process,User Account: User Account Modification
+T1556,Modify Authentication Process,File: File Modification
+T1556,Modify Authentication Process,Module: Module Load
+T1556,Modify Authentication Process,Cloud Service: Cloud Service Modification
+T1556,Modify Authentication Process,Windows Registry: Windows Registry Key Modification
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Metadata
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Stop
+T1578,Modify Cloud Compute Infrastructure,Snapshot: Snapshot Creation
+T1578,Modify Cloud Compute Infrastructure,Volume: Volume Modification
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Modification
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Creation
+T1578,Modify Cloud Compute Infrastructure,Volume: Volume Metadata
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Start
+T1578,Modify Cloud Compute Infrastructure,Cloud Service: Cloud Service Metadata
+T1578,Modify Cloud Compute Infrastructure,Volume: Volume Creation
+T1578,Modify Cloud Compute Infrastructure,Snapshot: Snapshot Modification
+T1578,Modify Cloud Compute Infrastructure,Snapshot: Snapshot Metadata
+T1578,Modify Cloud Compute Infrastructure,Volume: Volume Deletion
+T1578,Modify Cloud Compute Infrastructure,Snapshot: Snapshot Deletion
+T1578,Modify Cloud Compute Infrastructure,Instance: Instance Deletion
+T1601,Modify System Image,File: File Modification
+T1218.005,Mshta,Process: Process Creation
+T1218.005,Mshta,File: File Creation
+T1218.005,Mshta,Command: Command Execution
+T1218.005,Mshta,Network Traffic: Network Connection Creation
+T1218.007,Msiexec,Module: Module Load
+T1218.007,Msiexec,Network Traffic: Network Connection Creation
+T1218.007,Msiexec,Process: Process Creation
+T1218.007,Msiexec,Command: Command Execution
+T1090.003,Multi-hop Proxy,Network Traffic: Network Traffic Flow
+T1090.003,Multi-hop Proxy,Network Traffic: Network Traffic Content
+T1090.003,Multi-hop Proxy,Network Traffic: Network Connection Creation
+T1003.003,NTDS,Command: Command Execution
+T1003.003,NTDS,File: File Access
+T1564.004,NTFS File Attributes,Command: Command Execution
+T1564.004,NTFS File Attributes,File: File Modification
+T1564.004,NTFS File Attributes,Process: Process Creation
+T1564.004,NTFS File Attributes,File: File Metadata
+T1564.004,NTFS File Attributes,Process: OS API Execution
+T1546.007,Netsh Helper DLL,Command: Command Execution
+T1546.007,Netsh Helper DLL,Windows Registry: Windows Registry Key Modification
+T1546.007,Netsh Helper DLL,Module: Module Load
+T1546.007,Netsh Helper DLL,Process: Process Creation
+T1599.001,Network Address Translation Traversal,Network Traffic: Network Traffic Flow
+T1599.001,Network Address Translation Traversal,Network Traffic: Network Traffic Content
+T1599,Network Boundary Bridging,Network Traffic: Network Traffic Content
+T1599,Network Boundary Bridging,Network Traffic: Network Traffic Flow
+T1498,Network Denial of Service,Network Traffic: Network Traffic Flow
+T1498,Network Denial of Service,Sensor Health: Host Status
+T1556.004,Network Device Authentication,File: File Modification
+T1059.008,Network Device CLI,Command: Command Execution
+T1602.002,Network Device Configuration Dump,Network Traffic: Network Connection Creation
+T1602.002,Network Device Configuration Dump,Network Traffic: Network Traffic Content
+T1037.003,Network Logon Script,Command: Command Execution
+T1037.003,Network Logon Script,Active Directory: Active Directory Object Modification
+T1037.003,Network Logon Script,File: File Modification
+T1037.003,Network Logon Script,Process: Process Creation
+T1037.003,Network Logon Script,File: File Creation
+T1070.005,Network Share Connection Removal,Network Traffic: Network Traffic Content
+T1070.005,Network Share Connection Removal,Command: Command Execution
+T1070.005,Network Share Connection Removal,Process: Process Creation
+T1070.005,Network Share Connection Removal,User Account: User Account Authentication
+T1132.002,Non-Standard Encoding,Network Traffic: Network Traffic Content
+T1571,Non-Standard Port,Network Traffic: Network Traffic Flow
+T1571,Non-Standard Port,Network Traffic: Network Traffic Content
+T1499.001,OS Exhaustion Flood,Network Traffic: Network Traffic Flow
+T1499.001,OS Exhaustion Flood,Network Traffic: Network Traffic Content
+T1499.001,OS Exhaustion Flood,Sensor Health: Host Status
+T1588,Obtain Capabilities,Certificate: Certificate Registration
+T1588,Obtain Capabilities,Malware Repository: Malware Metadata
+T1588,Obtain Capabilities,Internet Scan: Response Content
+T1588,Obtain Capabilities,Malware Repository: Malware Content
+T1218.008,Odbcconf,Command: Command Execution
+T1218.008,Odbcconf,Process: Process Creation
+T1218.008,Odbcconf,Module: Module Load
+T1137.001,Office Template Macros,File: File Creation
+T1137.001,Office Template Macros,Windows Registry: Windows Registry Key Modification
+T1137.001,Office Template Macros,Command: Command Execution
+T1137.001,Office Template Macros,Process: Process Creation
+T1137.001,Office Template Macros,Windows Registry: Windows Registry Key Creation
+T1137.001,Office Template Macros,File: File Modification
+T1137.002,Office Test,Windows Registry: Windows Registry Key Creation
+T1137.002,Office Test,Command: Command Execution
+T1137.002,Office Test,File: File Modification
+T1137.002,Office Test,Windows Registry: Windows Registry Key Modification
+T1137.002,Office Test,File: File Creation
+T1137.002,Office Test,Process: Process Creation
+T1137.002,Office Test,Module: Module Load
+T1102.003,One-Way Communication,Network Traffic: Network Connection Creation
+T1102.003,One-Way Communication,Network Traffic: Network Traffic Flow
+T1102.003,One-Way Communication,Network Traffic: Network Traffic Content
+T1137.003,Outlook Forms,Application Log: Application Log Content
+T1137.003,Outlook Forms,Command: Command Execution
+T1137.003,Outlook Forms,Process: Process Creation
+T1137.004,Outlook Home Page,Application Log: Application Log Content
+T1137.004,Outlook Home Page,Command: Command Execution
+T1137.004,Outlook Home Page,Process: Process Creation
+T1137.005,Outlook Rules,Process: Process Creation
+T1137.005,Outlook Rules,Application Log: Application Log Content
+T1137.005,Outlook Rules,Command: Command Execution
+T1134.004,Parent PID Spoofing,Process: Process Creation
+T1134.004,Parent PID Spoofing,Process: OS API Execution
+T1134.004,Parent PID Spoofing,Process: Process Metadata
+T1550.002,Pass the Hash,Logon Session: Logon Session Creation
+T1550.002,Pass the Hash,Active Directory: Active Directory Credential Request
+T1550.002,Pass the Hash,User Account: User Account Authentication
+T1550.003,Pass the Ticket,User Account: User Account Authentication
+T1550.003,Pass the Ticket,Logon Session: Logon Session Creation
+T1550.003,Pass the Ticket,Active Directory: Active Directory Credential Request
+T1110.002,Password Cracking,User Account: User Account Authentication
+T1110.002,Password Cracking,Application Log: Application Log Content
+T1556.002,Password Filter DLL,Windows Registry: Windows Registry Key Modification
+T1556.002,Password Filter DLL,File: File Creation
+T1556.002,Password Filter DLL,Module: Module Load
+T1110.001,Password Guessing,User Account: User Account Authentication
+T1110.001,Password Guessing,Application Log: Application Log Content
+T1555.005,Password Managers,Process: Process Access
+T1555.005,Password Managers,Process: OS API Execution
+T1555.005,Password Managers,File: File Access
+T1555.005,Password Managers,Command: Command Execution
+T1201,Password Policy Discovery,User Account: User Account Metadata
+T1201,Password Policy Discovery,Command: Command Execution
+T1201,Password Policy Discovery,Process: Process Creation
+T1110.003,Password Spraying,User Account: User Account Authentication
+T1110.003,Password Spraying,Application Log: Application Log Content
+T1601.001,Patch System Image,File: File Modification
+T1574.007,Path Interception by PATH Environment Variable,File: File Creation
+T1574.007,Path Interception by PATH Environment Variable,Windows Registry: Windows Registry Key Modification
+T1574.007,Path Interception by PATH Environment Variable,Process: Process Creation
+T1574.008,Path Interception by Search Order Hijacking,Process: Process Creation
+T1574.008,Path Interception by Search Order Hijacking,File: File Modification
+T1574.008,Path Interception by Search Order Hijacking,File: File Creation
+T1574.009,Path Interception by Unquoted Path,File: File Modification
+T1574.009,Path Interception by Unquoted Path,File: File Creation
+T1574.009,Path Interception by Unquoted Path,Process: Process Creation
+T1566,Phishing,File: File Creation
+T1566,Phishing,Network Traffic: Network Traffic Flow
+T1566,Phishing,Application Log: Application Log Content
+T1566,Phishing,Network Traffic: Network Traffic Content
+T1598,Phishing for Information,Network Traffic: Network Traffic Content
+T1598,Phishing for Information,Application Log: Application Log Content
+T1598,Phishing for Information,Network Traffic: Network Traffic Flow
+T1556.003,Pluggable Authentication Modules,File: File Modification
+T1556.003,Pluggable Authentication Modules,Logon Session: Logon Session Creation
+T1205.001,Port Knocking,Network Traffic: Network Connection Creation
+T1205.001,Port Knocking,Network Traffic: Network Traffic Flow
+T1547.010,Port Monitors,Windows Registry: Windows Registry Key Modification
+T1547.010,Port Monitors,File: File Creation
+T1547.010,Port Monitors,Module: Module Load
+T1547.010,Port Monitors,Process: OS API Execution
+T1055.002,Portable Executable Injection,Process: Process Access
+T1055.002,Portable Executable Injection,Process: OS API Execution
+T1055.002,Portable Executable Injection,Process: Process Modification
+T1059.001,PowerShell,Script: Script Execution
+T1059.001,PowerShell,Process: Process Creation
+T1059.001,PowerShell,Process: Process Metadata
+T1059.001,PowerShell,Command: Command Execution
+T1059.001,PowerShell,Module: Module Load
+T1546.013,PowerShell Profile,File: File Modification
+T1546.013,PowerShell Profile,Command: Command Execution
+T1546.013,PowerShell Profile,Process: Process Creation
+T1546.013,PowerShell Profile,File: File Creation
+T1542,Pre-OS Boot,Drive: Drive Modification
+T1542,Pre-OS Boot,File: File Modification
+T1542,Pre-OS Boot,Network Traffic: Network Connection Creation
+T1542,Pre-OS Boot,File: File Creation
+T1542,Pre-OS Boot,Process: OS API Execution
+T1542,Pre-OS Boot,Driver: Driver Metadata
+T1542,Pre-OS Boot,Command: Command Execution
+T1542,Pre-OS Boot,Firmware: Firmware Modification
+T1547.012,Print Processors,Windows Registry: Windows Registry Key Modification
+T1547.012,Print Processors,File: File Creation
+T1547.012,Print Processors,Driver: Driver Load
+T1547.012,Print Processors,Module: Module Load
+T1547.012,Print Processors,Process: OS API Execution
+T1552.004,Private Keys,Command: Command Execution
+T1552.004,Private Keys,File: File Access
+T1003.007,Proc Filesystem,Command: Command Execution
+T1003.007,Proc Filesystem,File: File Access
+T1055.009,Proc Memory,File: File Modification
+T1055.013,Process Doppelgänging,File: File Metadata
+T1055.013,Process Doppelgänging,Process: OS API Execution
+T1055.012,Process Hollowing,Process: Process Creation
+T1055.012,Process Hollowing,Process: Process Modification
+T1055.012,Process Hollowing,Process: OS API Execution
+T1055.012,Process Hollowing,Process: Process Access
+T1001.003,Protocol or Service Impersonation,Network Traffic: Network Traffic Content
+T1572,Protocol Tunneling,Network Traffic: Network Traffic Flow
+T1572,Protocol Tunneling,Network Traffic: Network Traffic Content
+T1572,Protocol Tunneling,Network Traffic: Network Connection Creation
+T1055.008,Ptrace System Calls,Process: OS API Execution
+T1055.008,Ptrace System Calls,Process: Process Access
+T1055.008,Ptrace System Calls,Process: Process Modification
+T1216.001,PubPrn,Process: Process Creation
+T1216.001,PubPrn,Command: Command Execution
+T1216.001,PubPrn,Script: Script Execution
+T1059.006,Python,Process: Process Creation
+T1059.006,Python,Command: Command Execution
+T1037.004,RC Scripts,File: File Creation
+T1037.004,RC Scripts,Process: Process Creation
+T1037.004,RC Scripts,File: File Modification
+T1037.004,RC Scripts,Command: Command Execution
+T1563.002,RDP Hijacking,Logon Session: Logon Session Creation
+T1563.002,RDP Hijacking,Process: Process Creation
+T1563.002,RDP Hijacking,Command: Command Execution
+T1563.002,RDP Hijacking,Network Traffic: Network Traffic Flow
+T1563.002,RDP Hijacking,Network Traffic: Network Traffic Content
+T1542.004,ROMMONkit,Firmware: Firmware Modification
+T1547.007,Re-opened Applications,Command: Command Execution
+T1547.007,Re-opened Applications,File: File Modification
+T1600.001,Reduce Key Space,File: File Modification
+T1498.002,Reflection Amplification,Sensor Health: Host Status
+T1498.002,Reflection Amplification,Network Traffic: Network Traffic Flow
+T1620,Reflective Code Loading,Module: Module Load
+T1620,Reflective Code Loading,Script: Script Execution
+T1620,Reflective Code Loading,Process: OS API Execution
+T1547.001,Registry Run Keys / Startup Folder,Command: Command Execution
+T1547.001,Registry Run Keys / Startup Folder,File: File Modification
+T1547.001,Registry Run Keys / Startup Folder,Process: Process Creation
+T1547.001,Registry Run Keys / Startup Folder,Windows Registry: Windows Registry Key Creation
+T1547.001,Registry Run Keys / Startup Folder,Windows Registry: Windows Registry Key Modification
+T1218.009,Regsvcs/Regasm,Command: Command Execution
+T1218.009,Regsvcs/Regasm,Process: Process Creation
+T1218.010,Regsvr32,Module: Module Load
+T1218.010,Regsvr32,Command: Command Execution
+T1218.010,Regsvr32,Network Traffic: Network Connection Creation
+T1218.010,Regsvr32,Process: Process Creation
+T1219,Remote Access Tools,Process: Process Creation
+T1219,Remote Access Tools,Network Traffic: Network Traffic Flow
+T1219,Remote Access Tools,Network Traffic: Network Traffic Content
+T1219,Remote Access Tools,Drive: Drive Creation
+T1219,Remote Access Tools,Network Traffic: Network Connection Creation
+T1074.002,Remote Data Staging,File: File Creation
+T1074.002,Remote Data Staging,Command: Command Execution
+T1074.002,Remote Data Staging,File: File Access
+T1021.001,Remote Desktop Protocol,Network Traffic: Network Traffic Flow
+T1021.001,Remote Desktop Protocol,Logon Session: Logon Session Creation
+T1021.001,Remote Desktop Protocol,Network Traffic: Network Connection Creation
+T1021.001,Remote Desktop Protocol,Process: Process Creation
+T1021.001,Remote Desktop Protocol,Logon Session: Logon Session Metadata
+T1114.002,Remote Email Collection,Application Log: Application Log Content
+T1114.002,Remote Email Collection,Logon Session: Logon Session Creation
+T1114.002,Remote Email Collection,Command: Command Execution
+T1114.002,Remote Email Collection,Network Traffic: Network Connection Creation
+T1563,Remote Service Session Hijacking,Network Traffic: Network Traffic Flow
+T1563,Remote Service Session Hijacking,Network Traffic: Network Traffic Content
+T1563,Remote Service Session Hijacking,Command: Command Execution
+T1563,Remote Service Session Hijacking,Process: Process Creation
+T1563,Remote Service Session Hijacking,Logon Session: Logon Session Creation
+T1036.003,Rename Legitimate Utilities,File: File Modification
+T1036.003,Rename Legitimate Utilities,Process: Process Metadata
+T1036.003,Rename Legitimate Utilities,Command: Command Execution
+T1036.003,Rename Legitimate Utilities,File: File Metadata
+T1564.009,Resource Forking,File: File Metadata
+T1564.009,Resource Forking,Process: Process Creation
+T1564.009,Resource Forking,Command: Command Execution
+T1564.009,Resource Forking,File: File Creation
+T1496,Resource Hijacking,Cloud Service: Cloud Service Modification
+T1496,Resource Hijacking,Application Log: Application Log Content
+T1496,Resource Hijacking,Network Traffic: Network Traffic Content
+T1496,Resource Hijacking,Network Traffic: Network Traffic Flow
+T1496,Resource Hijacking,File: File Creation
+T1496,Resource Hijacking,Network Traffic: Network Connection Creation
+T1496,Resource Hijacking,Sensor Health: Host Status
+T1496,Resource Hijacking,Process: Process Creation
+T1496,Resource Hijacking,Command: Command Execution
+T1578.004,Revert Cloud Instance,Instance: Instance Start
+T1578.004,Revert Cloud Instance,Instance: Instance Metadata
+T1578.004,Revert Cloud Instance,Instance: Instance Stop
+T1578.004,Revert Cloud Instance,Instance: Instance Modification
+T1036.002,Right-to-Left Override,File: File Metadata
+T1207,Rogue Domain Controller,Active Directory: Active Directory Object Modification
+T1207,Rogue Domain Controller,Network Traffic: Network Traffic Content
+T1207,Rogue Domain Controller,User Account: User Account Authentication
+T1207,Rogue Domain Controller,Active Directory: Active Directory Object Creation
+T1564.006,Run Virtual Instance,Windows Registry: Windows Registry Key Modification
+T1564.006,Run Virtual Instance,Image: Image Metadata
+T1564.006,Run Virtual Instance,Service: Service Creation
+T1564.006,Run Virtual Instance,Process: Process Creation
+T1564.006,Run Virtual Instance,File: File Creation
+T1564.006,Run Virtual Instance,Command: Command Execution
+T1218.011,Rundll32,Process: Process Creation
+T1218.011,Rundll32,Command: Command Execution
+T1218.011,Rundll32,File: File Metadata
+T1218.011,Rundll32,Module: Module Load
+T1565.003,Runtime Data Manipulation,File: File Modification
+T1565.003,Runtime Data Manipulation,File: File Deletion
+T1565.003,Runtime Data Manipulation,Process: OS API Execution
+T1565.003,Runtime Data Manipulation,File: File Metadata
+T1565.003,Runtime Data Manipulation,File: File Creation
+T1606.002,SAML Tokens,Web Credential: Web Credential Usage
+T1606.002,SAML Tokens,Web Credential: Web Credential Creation
+T1606.002,SAML Tokens,Logon Session: Logon Session Creation
+T1606.002,SAML Tokens,User Account: User Account Authentication
+T1606.002,SAML Tokens,Logon Session: Logon Session Metadata
+T1606.002,SAML Tokens,Process: Process Creation
+T1134.005,SID-History Injection,Active Directory: Active Directory Object Modification
+T1134.005,SID-History Injection,Process: OS API Execution
+T1134.005,SID-History Injection,User Account: User Account Metadata
+T1553.003,SIP and Trust Provider Hijacking,Windows Registry: Windows Registry Key Modification
+T1553.003,SIP and Trust Provider Hijacking,Module: Module Load
+T1553.003,SIP and Trust Provider Hijacking,File: File Modification
+T1021.002,SMB/Windows Admin Shares,Network Share: Network Share Access
+T1021.002,SMB/Windows Admin Shares,Network Traffic: Network Traffic Flow
+T1021.002,SMB/Windows Admin Shares,Logon Session: Logon Session Creation
+T1021.002,SMB/Windows Admin Shares,Network Traffic: Network Connection Creation
+T1021.002,SMB/Windows Admin Shares,Process: Process Creation
+T1021.002,SMB/Windows Admin Shares,Command: Command Execution
+T1602.001,SNMP (MIB Dump),Network Traffic: Network Connection Creation
+T1602.001,SNMP (MIB Dump),Network Traffic: Network Traffic Content
+T1505.001,SQL Stored Procedures,Application Log: Application Log Content
+T1021.004,SSH,Logon Session: Logon Session Creation
+T1021.004,SSH,Process: Process Creation
+T1021.004,SSH,Network Traffic: Network Connection Creation
+T1098.004,SSH Authorized Keys,Command: Command Execution
+T1098.004,SSH Authorized Keys,Process: Process Creation
+T1098.004,SSH Authorized Keys,File: File Modification
+T1563.001,SSH Hijacking,Process: Process Creation
+T1563.001,SSH Hijacking,Network Traffic: Network Traffic Content
+T1563.001,SSH Hijacking,Command: Command Execution
+T1563.001,SSH Hijacking,Logon Session: Logon Session Creation
+T1563.001,SSH Hijacking,Network Traffic: Network Traffic Flow
+T1562.009,Safe Mode Boot,Windows Registry: Windows Registry Key Creation
+T1562.009,Safe Mode Boot,Process: Process Creation
+T1562.009,Safe Mode Boot,Windows Registry: Windows Registry Key Modification
+T1562.009,Safe Mode Boot,Command: Command Execution
+T1595.001,Scanning IP Blocks,Network Traffic: Network Traffic Content
+T1595.001,Scanning IP Blocks,Network Traffic: Network Traffic Flow
+T1053.005,Scheduled Task,Windows Registry: Windows Registry Key Creation
+T1053.005,Scheduled Task,File: File Modification
+T1053.005,Scheduled Task,File: File Creation
+T1053.005,Scheduled Task,Process: Process Creation
+T1053.005,Scheduled Task,Command: Command Execution
+T1053.005,Scheduled Task,Network Traffic: Network Traffic Flow
+T1053.005,Scheduled Task,Scheduled Job: Scheduled Job Creation
+T1546.002,Screensaver,File: File Modification
+T1546.002,Screensaver,File: File Creation
+T1546.002,Screensaver,Command: Command Execution
+T1546.002,Screensaver,Process: Process Creation
+T1546.002,Screensaver,Windows Registry: Windows Registry Key Modification
+T1594,Search Victim-Owned Websites,Application Log: Application Log Content
+T1003.002,Security Account Manager,Command: Command Execution
+T1003.002,Security Account Manager,File: File Access
+T1003.002,Security Account Manager,Windows Registry: Windows Registry Key Access
+T1003.002,Security Account Manager,File: File Creation
+T1518.001,Security Software Discovery,Process: Process Creation
+T1518.001,Security Software Discovery,Firewall: Firewall Metadata
+T1518.001,Security Software Discovery,Command: Command Execution
+T1518.001,Security Software Discovery,Process: OS API Execution
+T1518.001,Security Software Discovery,Firewall: Firewall Enumeration
+T1547.005,Security Support Provider,Command: Command Execution
+T1547.005,Security Support Provider,Module: Module Load
+T1547.005,Security Support Provider,Windows Registry: Windows Registry Key Modification
+T1555.002,Securityd Memory,Command: Command Execution
+T1555.002,Securityd Memory,Process: Process Access
+T1583.004,Server,Internet Scan: Response Metadata
+T1583.004,Server,Internet Scan: Response Content
+T1584.004,Server,Internet Scan: Response Content
+T1584.004,Server,Internet Scan: Response Metadata
+T1505,Server Software Component,Network Traffic: Network Traffic Flow
+T1505,Server Software Component,Application Log: Application Log Content
+T1505,Server Software Component,File: File Modification
+T1505,Server Software Component,File: File Creation
+T1505,Server Software Component,Process: Process Creation
+T1505,Server Software Component,Command: Command Execution
+T1505,Server Software Component,Network Traffic: Network Traffic Content
+T1569.002,Service Execution,Windows Registry: Windows Registry Key Modification
+T1569.002,Service Execution,Network Traffic: Network Traffic Flow
+T1569.002,Service Execution,Service: Service Creation
+T1569.002,Service Execution,Process: Process Creation
+T1569.002,Service Execution,Command: Command Execution
+T1499.002,Service Exhaustion Flood,Application Log: Application Log Content
+T1499.002,Service Exhaustion Flood,Sensor Health: Host Status
+T1499.002,Service Exhaustion Flood,Network Traffic: Network Traffic Flow
+T1499.002,Service Exhaustion Flood,Network Traffic: Network Traffic Content
+T1489,Service Stop,Process: Process Creation
+T1489,Service Stop,Process: Process Termination
+T1489,Service Stop,Windows Registry: Windows Registry Key Modification
+T1489,Service Stop,Command: Command Execution
+T1489,Service Stop,File: File Modification
+T1489,Service Stop,Process: OS API Execution
+T1489,Service Stop,Service: Service Metadata
+T1574.010,Services File Permissions Weakness,File: File Modification
+T1574.010,Services File Permissions Weakness,File: File Creation
+T1574.010,Services File Permissions Weakness,Process: Process Creation
+T1574.010,Services File Permissions Weakness,Service: Service Metadata
+T1574.011,Services Registry Permissions Weakness,Windows Registry: Windows Registry Key Modification
+T1574.011,Services Registry Permissions Weakness,Service: Service Modification
+T1574.011,Services Registry Permissions Weakness,Command: Command Execution
+T1574.011,Services Registry Permissions Weakness,Process: Process Creation
+T1548.001,Setuid and Setgid,Command: Command Execution
+T1548.001,Setuid and Setgid,File: File Metadata
+T1548.001,Setuid and Setgid,File: File Modification
+T1213.002,Sharepoint,Logon Session: Logon Session Creation
+T1213.002,Sharepoint,Application Log: Application Log Content
+T1213.002,Sharepoint,Cloud Service: Cloud Service Metadata
+T1547.009,Shortcut Modification,File: File Modification
+T1547.009,Shortcut Modification,Process: Process Creation
+T1547.009,Shortcut Modification,File: File Creation
+T1218,System Binary Proxy Execution,Network Traffic: Network Connection Creation
+T1218,System Binary Proxy Execution,Windows Registry: Windows Registry Key Modification
+T1218,System Binary Proxy Execution,Module: Module Load
+T1218,System Binary Proxy Execution,File: File Creation
+T1218,System Binary Proxy Execution,Process: OS API Execution
+T1218,System Binary Proxy Execution,Process: Process Creation
+T1218,System Binary Proxy Execution,Command: Command Execution
+T1216,System Script Proxy Execution,Command: Command Execution
+T1216,System Script Proxy Execution,Process: Process Creation
+T1216,System Script Proxy Execution,Script: Script Execution
+T1558.002,Silver Ticket,Logon Session: Logon Session Metadata
+T1585.001,Social Media Accounts,Network Traffic: Network Traffic Content
+T1585.001,Social Media Accounts,Persona: Social Media
+T1586.001,Social Media Accounts,Persona: Social Media
+T1586.001,Social Media Accounts,Network Traffic: Network Traffic Content
+T1592.002,Software,Internet Scan: Response Content
+T1518,Software Discovery,Process: OS API Execution
+T1518,Software Discovery,Command: Command Execution
+T1518,Software Discovery,Process: Process Creation
+T1518,Software Discovery,Firewall: Firewall Enumeration
+T1518,Software Discovery,Firewall: Firewall Metadata
+T1027.002,Software Packing,File: File Metadata
+T1036.006,Space after Filename,File: File Metadata
+T1566.001,Spearphishing Attachment,Network Traffic: Network Traffic Content
+T1566.001,Spearphishing Attachment,Network Traffic: Network Traffic Flow
+T1566.001,Spearphishing Attachment,Application Log: Application Log Content
+T1566.001,Spearphishing Attachment,File: File Creation
+T1598.002,Spearphishing Attachment,Network Traffic: Network Traffic Flow
+T1598.002,Spearphishing Attachment,Application Log: Application Log Content
+T1598.002,Spearphishing Attachment,Network Traffic: Network Traffic Content
+T1566.002,Spearphishing Link,Network Traffic: Network Traffic Flow
+T1566.002,Spearphishing Link,Application Log: Application Log Content
+T1566.002,Spearphishing Link,Network Traffic: Network Traffic Content
+T1598.003,Spearphishing Link,Application Log: Application Log Content
+T1598.003,Spearphishing Link,Network Traffic: Network Traffic Flow
+T1598.003,Spearphishing Link,Network Traffic: Network Traffic Content
+T1598.001,Spearphishing Service,Application Log: Application Log Content
+T1598.001,Spearphishing Service,Network Traffic: Network Traffic Flow
+T1598.001,Spearphishing Service,Network Traffic: Network Traffic Content
+T1566.003,Spearphishing via Service,Network Traffic: Network Traffic Flow
+T1566.003,Spearphishing via Service,Application Log: Application Log Content
+T1566.003,Spearphishing via Service,Network Traffic: Network Traffic Content
+T1608,Stage Capabilities,Internet Scan: Response Content
+T1132.001,Standard Encoding,Network Traffic: Network Traffic Content
+T1037.005,Startup Items,Command: Command Execution
+T1037.005,Startup Items,File: File Creation
+T1037.005,Startup Items,Process: Process Creation
+T1037.005,Startup Items,File: File Modification
+T1528,Steal Application Access Token,Active Directory: Active Directory Object Modification
+T1528,Steal Application Access Token,User Account: User Account Modification
+T1539,Steal Web Session Cookie,Process: Process Access
+T1539,Steal Web Session Cookie,File: File Access
+T1558,Steal or Forge Kerberos Tickets,Command: Command Execution
+T1558,Steal or Forge Kerberos Tickets,Logon Session: Logon Session Metadata
+T1558,Steal or Forge Kerberos Tickets,Active Directory: Active Directory Credential Request
+T1558,Steal or Forge Kerberos Tickets,File: File Access
+T1027.003,Steganography,File: File Metadata
+T1001.002,Steganography,Network Traffic: Network Traffic Content
+T1565.001,Stored Data Manipulation,File: File Modification
+T1565.001,Stored Data Manipulation,File: File Creation
+T1565.001,Stored Data Manipulation,File: File Deletion
+T1553,Subvert Trust Controls,Module: Module Load
+T1553,Subvert Trust Controls,Windows Registry: Windows Registry Key Creation
+T1553,Subvert Trust Controls,File: File Metadata
+T1553,Subvert Trust Controls,Command: Command Execution
+T1553,Subvert Trust Controls,Process: Process Creation
+T1553,Subvert Trust Controls,File: File Modification
+T1553,Subvert Trust Controls,Windows Registry: Windows Registry Key Modification
+T1548.003,Sudo and Sudo Caching,File: File Modification
+T1548.003,Sudo and Sudo Caching,Command: Command Execution
+T1548.003,Sudo and Sudo Caching,Process: Process Creation
+T1548.003,Sudo and Sudo Caching,Process: Process Metadata
+T1195,Supply Chain Compromise,Sensor Health: Host Status
+T1195,Supply Chain Compromise,File: File Metadata
+T1573.001,Symmetric Cryptography,Network Traffic: Network Traffic Content
+T1497.001,System Checks,Process: Process Creation
+T1497.001,System Checks,Command: Command Execution
+T1497.001,System Checks,Process: OS API Execution
+T1542.001,System Firmware,Firmware: Firmware Modification
+T1614.001,System Language Discovery,Process: Process Creation
+T1614.001,System Language Discovery,Process: OS API Execution
+T1614.001,System Language Discovery,Windows Registry: Windows Registry Key Access
+T1614.001,System Language Discovery,Command: Command Execution
+T1614,System Location Discovery,Process: Process Creation
+T1614,System Location Discovery,Process: OS API Execution
+T1614,System Location Discovery,Command: Command Execution
+T1569,System Services,Windows Registry: Windows Registry Key Modification
+T1569,System Services,Process: Process Creation
+T1569,System Services,Service: Service Creation
+T1569,System Services,File: File Modification
+T1569,System Services,Command: Command Execution
+T1529,System Shutdown/Reboot,Process: Process Creation
+T1529,System Shutdown/Reboot,Sensor Health: Host Status
+T1529,System Shutdown/Reboot,Command: Command Execution
+T1543.002,Systemd Service,Command: Command Execution
+T1543.002,Systemd Service,File: File Modification
+T1543.002,Systemd Service,Service: Service Creation
+T1543.002,Systemd Service,Service: Service Modification
+T1543.002,Systemd Service,Process: Process Creation
+T1543.002,Systemd Service,File: File Creation
+T1053.006,Systemd Timers,File: File Modification
+T1053.006,Systemd Timers,Process: Process Creation
+T1053.006,Systemd Timers,Command: Command Execution
+T1053.006,Systemd Timers,Scheduled Job: Scheduled Job Creation
+T1542.005,TFTP Boot,Command: Command Execution
+T1542.005,TFTP Boot,Network Traffic: Network Connection Creation
+T1542.005,TFTP Boot,Firmware: Firmware Modification
+T1221,Template Injection,Network Traffic: Network Connection Creation
+T1221,Template Injection,Process: Process Creation
+T1221,Template Injection,Network Traffic: Network Traffic Content
+T1055.003,Thread Execution Hijacking,Process: OS API Execution
+T1055.003,Thread Execution Hijacking,Process: Process Modification
+T1055.003,Thread Execution Hijacking,Process: Process Access
+T1055.005,Thread Local Storage,Process: Process Modification
+T1055.005,Thread Local Storage,Process: Process Access
+T1055.005,Thread Local Storage,Process: OS API Execution
+T1497.003,Time Based Evasion,Process: OS API Execution
+T1497.003,Time Based Evasion,Process: Process Creation
+T1497.003,Time Based Evasion,Command: Command Execution
+T1547.003,Time Providers,Process: Process Creation
+T1547.003,Time Providers,Command: Command Execution
+T1547.003,Time Providers,Windows Registry: Windows Registry Key Modification
+T1547.003,Time Providers,Module: Module Load
+T1070.006,Timestomp,Process: OS API Execution
+T1070.006,Timestomp,File: File Modification
+T1070.006,Timestomp,File: File Metadata
+T1070.006,Timestomp,Command: Command Execution
+T1134.001,Token Impersonation/Theft,Command: Command Execution
+T1134.001,Token Impersonation/Theft,Process: OS API Execution
+T1588.002,Tool,Malware Repository: Malware Metadata
+T1020.001,Traffic Duplication,Network Traffic: Network Connection Creation
+T1020.001,Traffic Duplication,Network Traffic: Network Traffic Flow
+T1205,Traffic Signaling,Network Traffic: Network Traffic Content
+T1205,Traffic Signaling,Network Traffic: Network Connection Creation
+T1205,Traffic Signaling,Process: Process Creation
+T1205,Traffic Signaling,Network Traffic: Network Traffic Flow
+T1537,Transfer Data to Cloud Account,Cloud Storage: Cloud Storage Modification
+T1537,Transfer Data to Cloud Account,Snapshot: Snapshot Creation
+T1537,Transfer Data to Cloud Account,Snapshot: Snapshot Modification
+T1537,Transfer Data to Cloud Account,Cloud Storage: Cloud Storage Metadata
+T1537,Transfer Data to Cloud Account,Snapshot: Snapshot Metadata
+T1537,Transfer Data to Cloud Account,Application Log: Application Log Content
+T1537,Transfer Data to Cloud Account,Network Traffic: Network Traffic Content
+T1537,Transfer Data to Cloud Account,Cloud Storage: Cloud Storage Creation
+T1565.002,Transmitted Data Manipulation,Process: OS API Execution
+T1565.002,Transmitted Data Manipulation,Network Traffic: Network Traffic Content
+T1565.002,Transmitted Data Manipulation,Network Traffic: Network Traffic Flow
+T1505.002,Transport Agent,File: File Creation
+T1505.002,Transport Agent,Application Log: Application Log Content
+T1546.005,Trap,File: File Creation
+T1546.005,Trap,Process: Process Creation
+T1546.005,Trap,Command: Command Execution
+T1546.005,Trap,File: File Modification
+T1199,Trusted Relationship,Logon Session: Logon Session Creation
+T1199,Trusted Relationship,Logon Session: Logon Session Metadata
+T1199,Trusted Relationship,Network Traffic: Network Traffic Content
+T1199,Trusted Relationship,Application Log: Application Log Content
+T1059.004,Unix Shell,Process: Process Creation
+T1059.004,Unix Shell,Command: Command Execution
+T1546.004,Unix Shell Configuration Modification,Process: Process Creation
+T1546.004,Unix Shell Configuration Modification,File: File Creation
+T1546.004,Unix Shell Configuration Modification,Command: Command Execution
+T1546.004,Unix Shell Configuration Modification,File: File Modification
+T1552,Unsecured Credentials,Windows Registry: Windows Registry Key Access
+T1552,Unsecured Credentials,Application Log: Application Log Content
+T1552,Unsecured Credentials,Command: Command Execution
+T1552,Unsecured Credentials,Process: Process Creation
+T1552,Unsecured Credentials,File: File Access
+T1552,Unsecured Credentials,User Account: User Account Authentication
+T1535,Unused/Unsupported Cloud Regions,Instance: Instance Creation
+T1535,Unused/Unsupported Cloud Regions,Instance: Instance Metadata
+T1608.001,Upload Malware,Internet Scan: Response Content
+T1608.002,Upload Tool,Internet Scan: Response Content
+T1550,Use Alternate Authentication Material,Application Log: Application Log Content
+T1550,Use Alternate Authentication Material,Logon Session: Logon Session Creation
+T1550,Use Alternate Authentication Material,Active Directory: Active Directory Credential Request
+T1550,Use Alternate Authentication Material,Web Credential: Web Credential Usage
+T1550,Use Alternate Authentication Material,User Account: User Account Authentication
+T1497.002,User Activity Based Checks,Process: OS API Execution
+T1497.002,User Activity Based Checks,Process: Process Creation
+T1497.002,User Activity Based Checks,Command: Command Execution
+T1204,User Execution,Instance: Instance Start
+T1204,User Execution,File: File Creation
+T1204,User Execution,Network Traffic: Network Connection Creation
+T1204,User Execution,Container: Container Creation
+T1204,User Execution,Instance: Instance Creation
+T1204,User Execution,Network Traffic: Network Traffic Content
+T1204,User Execution,Process: Process Creation
+T1204,User Execution,Command: Command Execution
+T1204,User Execution,Image: Image Creation
+T1204,User Execution,Application Log: Application Log Content
+T1204,User Execution,Container: Container Start
+T1564.007,VBA Stomping,File: File Metadata
+T1564.007,VBA Stomping,Script: Script Execution
+T1055.014,VDSO Hijacking,Process: OS API Execution
+T1055.014,VDSO Hijacking,Module: Module Load
+T1021.005,VNC,Process: Process Creation
+T1021.005,VNC,Logon Session: Logon Session Creation
+T1021.005,VNC,Network Traffic: Network Connection Creation
+T1218.012,Verclsid,Command: Command Execution
+T1218.012,Verclsid,Process: Process Creation
+T1583.003,Virtual Private Server,Internet Scan: Response Content
+T1583.003,Virtual Private Server,Internet Scan: Response Metadata
+T1584.003,Virtual Private Server,Internet Scan: Response Content
+T1584.003,Virtual Private Server,Internet Scan: Response Metadata
+T1497,Virtualization/Sandbox Evasion,Command: Command Execution
+T1497,Virtualization/Sandbox Evasion,Process: Process Creation
+T1497,Virtualization/Sandbox Evasion,Process: OS API Execution
+T1059.005,Visual Basic,Module: Module Load
+T1059.005,Visual Basic,Command: Command Execution
+T1059.005,Visual Basic,Process: Process Creation
+T1059.005,Visual Basic,Script: Script Execution
+T1595.002,Vulnerability Scanning,Network Traffic: Network Traffic Content
+T1595.002,Vulnerability Scanning,Network Traffic: Network Traffic Flow
+T1600,Weaken Encryption,File: File Modification
+T1606.001,Web Cookies,Logon Session: Logon Session Creation
+T1606.001,Web Cookies,Web Credential: Web Credential Usage
+T1056.003,Web Portal Capture,File: File Modification
+T1071.001,Web Protocols,Network Traffic: Network Traffic Content
+T1071.001,Web Protocols,Network Traffic: Network Traffic Flow
+T1583.006,Web Services,Internet Scan: Response Content
+T1584.006,Web Services,Internet Scan: Response Content
+T1550.004,Web Session Cookie,Application Log: Application Log Content
+T1550.004,Web Session Cookie,Web Credential: Web Credential Usage
+T1505.003,Web Shell,Application Log: Application Log Content
+T1505.003,Web Shell,Process: Process Creation
+T1505.003,Web Shell,File: File Creation
+T1505.003,Web Shell,Network Traffic: Network Traffic Content
+T1505.003,Web Shell,Network Traffic: Network Traffic Flow
+T1505.003,Web Shell,File: File Modification
+T1059.003,Windows Command Shell,Command: Command Execution
+T1059.003,Windows Command Shell,Process: Process Creation
+T1555.004,Windows Credential Manager,File: File Access
+T1555.004,Windows Credential Manager,Command: Command Execution
+T1555.004,Windows Credential Manager,Process: OS API Execution
+T1555.004,Windows Credential Manager,Process: Process Creation
+T1222.001,Windows File and Directory Permissions Modification,Command: Command Execution
+T1222.001,Windows File and Directory Permissions Modification,Active Directory: Active Directory Object Modification
+T1222.001,Windows File and Directory Permissions Modification,Process: Process Creation
+T1222.001,Windows File and Directory Permissions Modification,File: File Metadata
+T1546.003,Windows Management Instrumentation Event Subscription,File: File Creation
+T1546.003,Windows Management Instrumentation Event Subscription,Process: Process Creation
+T1546.003,Windows Management Instrumentation Event Subscription,Command: Command Execution
+T1546.003,Windows Management Instrumentation Event Subscription,WMI: WMI Creation
+T1021.006,Windows Remote Management,Process: Process Creation
+T1021.006,Windows Remote Management,Logon Session: Logon Session Creation
+T1021.006,Windows Remote Management,Network Traffic: Network Connection Creation
+T1021.006,Windows Remote Management,Command: Command Execution
+T1021.006,Windows Remote Management,Network Traffic: Network Traffic Flow
+T1021.006,Windows Remote Management,Service: Service Metadata
+T1543.003,Windows Service,Windows Registry: Windows Registry Key Modification
+T1543.003,Windows Service,Process: Process Creation
+T1543.003,Windows Service,Network Traffic: Network Traffic Flow
+T1543.003,Windows Service,Service: Service Creation
+T1543.003,Windows Service,Command: Command Execution
+T1543.003,Windows Service,File: File Metadata
+T1543.003,Windows Service,Windows Registry: Windows Registry Key Creation
+T1543.003,Windows Service,Driver: Driver Load
+T1543.003,Windows Service,Service: Service Modification
+T1543.003,Windows Service,Process: OS API Execution
+T1547.004,Winlogon Helper DLL,Command: Command Execution
+T1547.004,Winlogon Helper DLL,Module: Module Load
+T1547.004,Winlogon Helper DLL,Process: Process Creation
+T1547.004,Winlogon Helper DLL,Windows Registry: Windows Registry Key Modification
+T1547.013,XDG Autostart Entries,File: File Creation
+T1547.013,XDG Autostart Entries,Command: Command Execution
+T1547.013,XDG Autostart Entries,Process: Process Creation
+T1547.013,XDG Autostart Entries,File: File Modification
+T1220,XSL Script Processing,Module: Module Load
+T1220,XSL Script Processing,Process: Process Creation
+T1505.005,Terminal Services DLL,Module: Module Load
+T1505.005,Terminal Services DLL,Command: Command Execution
+T1505.005,Terminal Services DLL,File: File Modification
+T1505.005,Terminal Services DLL,Windows Registry: Windows Registry Key Modification
+T1505.005,Terminal Services DLL,Process: Process Creation
+T1557.003,DHCP Spoofing,Network Traffic: Network Traffic Content
+T1557.003,DHCP Spoofing,Application Log: Application Log Content
+T1557.003,DHCP Spoofing,Network Traffic: Network Traffic Flow
+T1647,Plist File Modification,Command: Command Execution
+T1647,Plist File Modification,Process: Process Creation
+T1647,Plist File Modification,File: File Modification
+T1098.005,Device Registration,Application Log: Application Log Content
+T1098.005,Device Registration,Active Directory: Active Directory Object Creation
+T1098.005,Device Registration,User Account: User Account Modification
+T1559.003,XPC Services,Process: Process Access
+T1621,Multi-Factor Authentication Request Generation,User Account: User Account Authentication
+T1621,Multi-Factor Authentication Request Generation,Logon Session: Logon Session Metadata
+T1621,Multi-Factor Authentication Request Generation,Application Log: Application Log Content
+T1621,Multi-Factor Authentication Request Generation,Logon Session: Logon Session Creation
+T1574.013,KernelCallbackTable,Process: OS API Execution
+T1595.003,Wordlist Scanning,Network Traffic: Network Traffic Content
+T1556.005,Reversible Encryption,Active Directory: Active Directory Object Modification
+T1556.005,Reversible Encryption,Command: Command Execution
+T1556.005,Reversible Encryption,User Account: User Account Metadata
+T1556.005,Reversible Encryption,Script: Script Execution
+T1622,Debugger Evasion,Process: Process Creation
+T1622,Debugger Evasion,Process: OS API Execution
+T1622,Debugger Evasion,Application Log: Application Log Content
+T1622,Debugger Evasion,Command: Command Execution
+T1055.015,ListPlanting,Process: Process Modification
+T1055.015,ListPlanting,Process: OS API Execution
+T1564.010,Process Argument Spoofing,Process: Process Creation
+T1205.002,Socket Filters,Process: Process Creation
+T1205.002,Socket Filters,Network Traffic: Network Connection Creation
+T1583.007,Serverless,Internet Scan: Response Content
+T1027.009,Embedded Payloads,File: File Creation
+T1027.009,Embedded Payloads,File: File Metadata
+T1027.008,Stripped Payloads,File: File Metadata
+T1070.007,Clear Network Connection History and Configurations,Process: Process Creation
+T1070.007,Clear Network Connection History and Configurations,Windows Registry: Windows Registry Key Modification
+T1070.007,Clear Network Connection History and Configurations,Command: Command Execution
+T1070.007,Clear Network Connection History and Configurations,Firewall: Firewall Rule Modification
+T1070.007,Clear Network Connection History and Configurations,File: File Modification
+T1070.008,Clear Mailbox Data,Application Log: Application Log Content
+T1070.008,Clear Mailbox Data,File: File Deletion
+T1070.008,Clear Mailbox Data,File: File Modification
+T1070.008,Clear Mailbox Data,Command: Command Execution
+T1070.008,Clear Mailbox Data,Process: Process Creation
+T1556.007,Hybrid Identity,File: File Modification
+T1556.007,Hybrid Identity,Module: Module Load
+T1556.007,Hybrid Identity,Application Log: Application Log Content
+T1556.007,Hybrid Identity,Logon Session: Logon Session Creation
+T1649,Steal or Forge Authentication Certificates,Command: Command Execution
+T1649,Steal or Forge Authentication Certificates,Application Log: Application Log Content
+T1649,Steal or Forge Authentication Certificates,Active Directory: Active Directory Credential Request
+T1649,Steal or Forge Authentication Certificates,Active Directory: Active Directory Object Modification
+T1649,Steal or Forge Authentication Certificates,Windows Registry: Windows Registry Key Access
+T1649,Steal or Forge Authentication Certificates,File: File Access
+T1649,Steal or Forge Authentication Certificates,Logon Session: Logon Session Creation
+T1556.006,Multi-Factor Authentication,Logon Session: Logon Session Creation
+T1556.006,Multi-Factor Authentication,Application Log: Application Log Content
+T1556.006,Multi-Factor Authentication,Active Directory: Active Directory Object Modification
+T1556.006,Multi-Factor Authentication,User Account: User Account Authentication
+T1556.006,Multi-Factor Authentication,User Account: User Account Modification
+T1070.009,Clear Persistence,File: File Deletion
+T1070.009,Clear Persistence,User Account: User Account Deletion
+T1070.009,Clear Persistence,File: File Modification
+T1070.009,Clear Persistence,Windows Registry: Windows Registry Key Modification
+T1070.009,Clear Persistence,Process: Process Creation
+T1070.009,Clear Persistence,Windows Registry: Windows Registry Key Deletion
+T1070.009,Clear Persistence,Scheduled Job: Scheduled Job Modification
+T1070.009,Clear Persistence,Command: Command Execution
+T1546.016,Installer Packages,Process: Process Creation
+T1546.016,Installer Packages,Command: Command Execution
+T1546.016,Installer Packages,File: File Creation
+T1584.007,Serverless,Internet Scan: Response Content
+T1608.006,SEO Poisoning,Internet Scan: Response Content
+T1648,Serverless Execution,Cloud Service: Cloud Service Modification
+T1648,Serverless Execution,Application Log: Application Log Content
+T1027.007,Dynamic API Resolution,Module: Module Load
+T1027.007,Dynamic API Resolution,File: File Metadata
+T1027.007,Dynamic API Resolution,Process: OS API Execution
+T1027.011,Fileless Storage,Windows Registry: Windows Registry Key Creation
+T1027.011,Fileless Storage,WMI: WMI Creation
+T1027.011,Fileless Storage,Process: Process Creation
+T1583.008,Malvertising,Internet Scan: Response Content
+T1036.008,Masquerade File Type,File: File Modification
+T1036.008,Masquerade File Type,Command: Command Execution
+T1652,Device Driver Discovery,Command: Command Execution
+T1652,Device Driver Discovery,Process: Process Creation
+T1652,Device Driver Discovery,Process: OS API Execution
+T1652,Device Driver Discovery,Windows Registry: Windows Registry Key Access
+T1059.009,Cloud API,Command: Command Execution
+T1021.007,Cloud Services,Logon Session: Logon Session Creation
+T1556.008,Network Provider DLL,Windows Registry: Windows Registry Key Creation
+T1556.008,Network Provider DLL,Windows Registry: Windows Registry Key Modification
+T1556.008,Network Provider DLL,Process: OS API Execution
+T1556.008,Network Provider DLL,File: File Creation
+T1552.008,Chat Messages,Application Log: Application Log Content
+T1567.003,Exfiltration to Text Storage Sites,Network Traffic: Network Traffic Content
+T1567.003,Exfiltration to Text Storage Sites,Network Traffic: Network Traffic Flow
+T1562.011,Spoof Security Alerting,Process: Process Creation
+T1562.011,Spoof Security Alerting,Sensor Health: Host Status
+T1027.010,Command Obfuscation,File: File Metadata
+T1027.010,Command Obfuscation,Script: Script Execution
+T1027.010,Command Obfuscation,Command: Command Execution
+T1651,Cloud Administration Command,Command: Command Execution
+T1651,Cloud Administration Command,Process: Process Creation
+T1651,Cloud Administration Command,Script: Script Execution
+T1036.009,Break Process Trees,Process: OS API Execution
+T1036.009,Break Process Trees,Process: Process Creation
+T1098.006,Additional Container Cluster Roles,User Account: User Account Modification
+T1659,Content Injection,Network Traffic: Network Traffic Content
+T1659,Content Injection,Process: Process Creation
+T1659,Content Injection,File: File Creation
+T1567.004,Exfiltration Over Webhook,Application Log: Application Log Content
+T1567.004,Exfiltration Over Webhook,Command: Command Execution
+T1567.004,Exfiltration Over Webhook,Network Traffic: Network Traffic Flow
+T1567.004,Exfiltration Over Webhook,Network Traffic: Network Traffic Content
+T1567.004,Exfiltration Over Webhook,File: File Access
+T1021.008,Direct Cloud VM Connections,Logon Session: Logon Session Creation
+T1016.002,Wi-Fi Discovery,Process: OS API Execution
+T1016.002,Wi-Fi Discovery,Command: Command Execution
+T1564.011,Ignore Process Interrupts,Process: Process Creation
+T1564.011,Ignore Process Interrupts,Command: Command Execution
+T1562.012,Disable or Modify Linux Audit System,Process: OS API Execution
+T1562.012,Disable or Modify Linux Audit System,File: File Modification
+T1562.012,Disable or Modify Linux Audit System,Command: Command Execution
+T1562.012,Disable or Modify Linux Audit System,File: File Deletion
+T1562.012,Disable or Modify Linux Audit System,Process: Process Modification
+T1598.004,Spearphishing Voice,Application Log: Application Log Content
+T1548.005,Temporary Elevated Cloud Access,User Account: User Account Modification
+T1657,Financial Theft,Application Log: Application Log Content
+T1654,Log Enumeration,File: File Access
+T1654,Log Enumeration,Command: Command Execution
+T1654,Log Enumeration,Process: Process Creation
+T1027.012,LNK Icon Smuggling,File: File Metadata
+T1027.012,LNK Icon Smuggling,File: File Creation
+T1566.004,Spearphishing Voice,Application Log: Application Log Content
+T1656,Impersonation,Application Log: Application Log Content
+T1578.005,Modify Cloud Compute Configurations,Cloud Service: Cloud Service Modification
+T1555.006,Cloud Secrets Management Stores,Cloud Service: Cloud Service Enumeration
+T1653,Power Settings,File: File Modification
+T1653,Power Settings,Command: Command Execution
+T1564.012,File/Path Exclusions,File: File Creation
+T1027.013,Encrypted/Encoded File,File: File Creation
+T1027.013,Encrypted/Encoded File,File: File Metadata
+T1584.008,Network Devices,Internet Scan: Response Content
+T1574.014,AppDomainManager,Module: Module Load
+T1574.014,AppDomainManager,File: File Creation
+T1574.014,AppDomainManager,Process: Process Creation
+T1059.010,AutoHotKey & AutoIT,Process: Process Creation
+T1059.010,AutoHotKey & AutoIT,Command: Command Execution
+T1218.015,Electron Applications,Command: Command Execution
+T1218.015,Electron Applications,Process: Process Creation
+T1543.005,Container Service,Command: Command Execution
+T1543.005,Container Service,Container: Container Creation
+T1556.009,Conditional Access Policies,Active Directory: Active Directory Object Modification
+T1556.009,Conditional Access Policies,Cloud Service: Cloud Service Modification
+T1216.002,SyncAppvPublishingServer,Script: Script Execution
+T1216.002,SyncAppvPublishingServer,Command: Command Execution
+T1216.002,SyncAppvPublishingServer,Process: Process Creation
+T1548.006,TCC Manipulation,Command: Command Execution
+T1548.006,TCC Manipulation,File: File Modification
+T1548.006,TCC Manipulation,Process: Process Creation
+T1665,Hide Infrastructure,Internet Scan: Response Metadata
+T1665,Hide Infrastructure,Network Traffic: Network Traffic Content
+T1665,Hide Infrastructure,Domain Name: Domain Registration
+T1665,Hide Infrastructure,Internet Scan: Response Content
+T1666,Modify Cloud Resource Hierarchy,Cloud Service: Cloud Service Modification
+T1485.001,Lifecycle-Triggered Deletion,Cloud Storage: Cloud Storage Modification
+T1496.003,SMS Pumping,Application Log: Application Log Content
+T1071.005,Publish/Subscribe Protocols,Network Traffic: Network Traffic Flow
+T1071.005,Publish/Subscribe Protocols,Network Traffic: Network Traffic Content
+T1558.005,Ccache Files,File: File Access
+T1098.007,Additional Local or Domain Groups,User Account: User Account Modification
+T1557.004,Evil Twin,Network Traffic: Network Traffic Content
+T1557.004,Evil Twin,Network Traffic: Network Traffic Flow
+T1480.002,Mutual Exclusion,Process: OS API Execution
+T1480.002,Mutual Exclusion,File: File Creation
+T1496.002,Bandwidth Hijacking,Network Traffic: Network Traffic Flow
+T1496.002,Bandwidth Hijacking,File: File Creation
+T1496.002,Bandwidth Hijacking,Command: Command Execution
+T1496.002,Bandwidth Hijacking,Process: Process Creation
+T1496.002,Bandwidth Hijacking,Network Traffic: Network Traffic Content
+T1496.002,Bandwidth Hijacking,Network Traffic: Network Connection Creation
+T1496.004,Cloud Service Hijacking,Cloud Service: Cloud Service Modification
+T1496.004,Cloud Service Hijacking,Application Log: Application Log Content
+T1496.001,Compute Hijacking,Command: Command Execution
+T1496.001,Compute Hijacking,Network Traffic: Network Connection Creation
+T1496.001,Compute Hijacking,Network Traffic: Network Traffic Content
+T1496.001,Compute Hijacking,Network Traffic: Network Traffic Flow
+T1496.001,Compute Hijacking,Sensor Health: Host Status
+T1496.001,Compute Hijacking,Process: Process Creation
+T1496.001,Compute Hijacking,File: File Creation
+T1059.011,Lua,Command: Command Execution
+T1059.011,Lua,Script: Script Execution
+T1027.014,Polymorphic Code,Application Log: Application Log Content
+T1027.014,Polymorphic Code,File: File Creation
+T1027.014,Polymorphic Code,File: File Metadata
+T1213.004,Customer Relationship Management Software,Logon Session: Logon Session Creation
+T1213.004,Customer Relationship Management Software,Application Log: Application Log Content
+T1127.002,ClickOnce,Process: Process Creation
+T1127.002,ClickOnce,Command: Command Execution
+T1127.002,ClickOnce,Process: Process Metadata
+T1127.002,ClickOnce,Module: Module Load
+T1070.010,Relocate Malware,File: File Modification
+T1036.010,Masquerade Account Name,User Account: User Account Creation
+T1546.017,Udev Rules,Process: Process Creation
+T1546.017,Udev Rules,File: File Modification
+T1213.005,Messaging Applications,Application Log: Application Log Content
+T1176.001,Browser Extensions,Windows Registry: Windows Registry Key Creation
+T1176.001,Browser Extensions,Process: Process Creation
+T1176.001,Browser Extensions,Command: Command Execution
+T1176.001,Browser Extensions,File: File Creation
+T1176.001,Browser Extensions,Network Traffic: Network Connection Creation
+T1675,ESXi Administration Command,Application Log: Application Log Content
+T1569.003,Systemctl,Command: Command Execution
+T1569.003,Systemctl,Process: Process Creation
+T1569.003,Systemctl,Service: Service Creation
+T1569.003,Systemctl,File: File Modification
+T1036.011,Overwrite Process Arguments,Process: Process Metadata
+T1564.013,Bind Mounts,File: File Creation
+T1564.013,Bind Mounts,Command: Command Execution
+T1564.013,Bind Mounts,Process: OS API Execution
+T1674,Input Injection,Process: Process Creation
+T1674,Input Injection,Script: Script Execution
+T1674,Input Injection,Drive: Drive Creation
+T1176.002,IDE Extensions,Process: Process Creation
+T1176.002,IDE Extensions,Network Traffic: Network Traffic Flow
+T1027.016,Junk Code Insertion,File: File Metadata
+T1673,Virtual Machine Discovery,Command: Command Execution
+T1564.014,Extended Attributes,Command: Command Execution
+T1564.014,Extended Attributes,File: File Metadata
+T1564.014,Extended Attributes,Process: Process Creation
+T1219.001,IDE Tunneling,Process: Process Creation
+T1219.001,IDE Tunneling,Network Traffic: Network Connection Creation
+T1219.001,IDE Tunneling,File: File Creation
+T1027.017,SVG Smuggling,File: File Creation
+T1127.003,JamPlus,Process: Process Creation
+T1219.003,Remote Access Hardware,Drive: Drive Creation
+T1667,Email Bombing,Application Log: Application Log Content
+T1667,Email Bombing,Network Traffic: Network Traffic Flow
+T1667,Email Bombing,File: File Creation
+T1671,Cloud Application Integration,Active Directory: Active Directory Object Modification
+T1671,Cloud Application Integration,Cloud Service: Cloud Service Modification
+T1059.012,Hypervisor CLI,Command: Command Execution
+T1219.002,Remote Desktop Software,Network Traffic: Network Traffic Content
+T1219.002,Remote Desktop Software,Process: Process Creation
+T1219.002,Remote Desktop Software,Network Traffic: Network Connection Creation
+T1668,Exclusive Control,Process: Process Termination
+T1668,Exclusive Control,Command: Command Execution
+T1672,Email Spoofing,Application Log: Application Log Content
+T1204.004,Malicious Copy and Paste,File: File Creation
+T1204.004,Malicious Copy and Paste,Network Traffic: Network Traffic Content
+T1204.004,Malicious Copy and Paste,Command: Command Execution
+T1204.004,Malicious Copy and Paste,Process: Process Creation
+T1204.004,Malicious Copy and Paste,Network Traffic: Network Connection Creation
+T1505.006,vSphere Installation Bundles,Command: Command Execution
+T1505.006,vSphere Installation Bundles,Application Log: Application Log Content
+T1027.015,Compression,File: File Creation
+T1027.015,Compression,File: File Metadata
+T1669,Wi-Fi Networks,Network Traffic: Network Traffic Flow
+T1669,Wi-Fi Networks,Network Traffic: Network Connection Creation
+T1669,Wi-Fi Networks,Firewall: Firewall Rule Modification

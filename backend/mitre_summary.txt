@@ -1,0 +1,22 @@
+Files processed: 37
+Total STIX objects seen (aggregate): 522088
+Total attack-pattern (techniques) unique extracted: 823
+
+Top object types (counts):
+  relationship: 462940
+  attack-pattern: 21493
+  malware: 16348
+  course-of-action: 10177
+  intrusion-set: 4735
+  tool: 2614
+  x-mitre-data-component: 2071
+  x-mitre-data-source: 722
+  x-mitre-tactic: 465
+  campaign: 377
+  x-mitre-collection: 37
+  identity: 37
+  marking-definition: 37
+  x-mitre-matrix: 35
+
+Generated CSV: C:\Users\HP\Desktop\Module2&3\backend\mitre_techniques.csv
+Generated at: 2025-09-30T12:52:23.321554Z

@@ -1,0 +1,26 @@
+Total techniques: 823
+
+Counts per domain:
+  enterprise-attack: 823
+
+Top 20 data sources:
+  Command: Command Execution: 297
+  Process: Process Creation: 261
+  Network Traffic: Network Traffic Content: 119
+  File: File Creation: 116
+  File: File Modification: 114
+  Network Traffic: Network Traffic Flow: 103
+  Process: OS API Execution: 102
+  Application Log: Application Log Content: 94
+  Network Traffic: Network Connection Creation: 68
+  Windows Registry: Windows Registry Key Modification: 68
+  Module: Module Load: 58
+  File: File Metadata: 51
+  File: File Access: 50
+  Logon Session: Logon Session Creation: 41
+  Script: Script Execution: 33
+  Internet Scan: Response Content: 28
+  User Account: User Account Authentication: 27
+  Windows Registry: Windows Registry Key Creation: 23
+  Process: Process Access: 21
+  Active Directory: Active Directory Object Modification: 20
